@@ -1,6 +1,1235 @@
 {
- "updatedAt": "2026-12-22T00:52:25.887Z",
+ "updatedAt": "2026-12-22T23:23:14.547Z",
  "articles": [
+  {
+   "id": "10efc39c-f7c3-11f1-823a-cb5ecd099d40",
+   "title": "AI Users Worry They'll Stop Thinking for Themselves",
+   "intro": "Explore concerns about overreliance on AI, results from a global survey, and which areas of life people want to protect from AI technology.",
+   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/1BfLF9UytRUoRuIEvfF3rE.jpeg",
+   "contentLevel": 6,
+   "level": "intermediate",
+   "publishedAt": "2026-12-22T17:00:00Z",
+   "url": "https://engoo.com/app/daily-news/article/ai-users-worry-theyll-stop-thinking-for-themselves/EO_DnPfDEfGCOstezQmdQA",
+   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0g0U6oiOpDGGXmXwarkPUB.mpga",
+   "paragraphs": [
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "A new survey by AI company Anthropic has found that many AI users worry about becoming too reliant on it.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2hK4V7V0WC4Emi8jG7m3Bf.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The company interviewed around 490,000 users of its AI chatbot, Claude, across 180 countries about their experiences with AI and how they see its future.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/790pc5MDKBslLPXeLKUtwk.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Although participants weren't specifically asked about relying too much on AI, more than 215,000 — or almost 44% — mentioned this themselves.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1gawYuiFkhO9pa7LkXL1ek.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Of these, 62% had already seen signs of overreliance on AI in themselves, others or both, while 38% worried it could happen in the future.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5JCCZ5W4PsCpsbDWnfvWvP.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Many were afraid they would stop thinking for themselves.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6I5crdTSsNNo9CJLV13K18.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "\"I've stopped thinking,\" said one participant in Japan.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5yvS5NaE6czHWq5DGuCxWS.mpga"
+      },
+      {
+       "text": "\"At first I'd take the extra step of thinking it through a bit myself and laying out the key points before handing it to the AI, but lately I don't even think that much, I just ask.\"",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7Bq6jruTsHW3kHpeuLgKgD.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "When asked which areas of life they wanted to protect from AI, the most common answers were jobs, friendships and the arts.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2Zv7e6wiJdL6yPGbS6Xss5.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Some worried about people losing their jobs to AI, while others were afraid that people might start turning to AI instead of other people for friendship and support.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6WvEaZ4VYDUwHBXYjynHHV.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "When it came to the arts, many felt that human feelings and experiences were an important part of creative work — something AI couldn't replace.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7UbKSvJFre9JkS6iIlguFV.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "As one participant said, \"What makes art art is that it is human.\"",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7WvCm62AHb8Ax3BuyGcQTL.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "So while AI can make our lives easier, perhaps learning when not to use it is just as important as learning how to use it.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4uEDd3vyE2UUn3LNl3TLMK.mpga"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "experience",
+     "pos": "Noun",
+     "pron": "ɪkˈspiːriːəns",
+     "definition": "knowledge and skill that has been gained by doing something for a period of time",
+     "ko": "경험, 경력",
+     "audio": "https://assets.app.engoo.com/sounds/9KHjMIiR8lkYaCrtUW064bJdJPw76wrVlpJ05bckVtQ.mpga",
+     "examples": [
+      {
+       "text": "Do you have any experience working with children?",
+       "audio": "https://assets.app.engoo.com/sounds/1FD5eoi3oCx70iz3SmaElr.mpga"
+      }
+     ]
+    },
+    {
+     "word": "specifically",
+     "pos": "Adverb",
+     "pron": "spəˈsɪfɪkli",
+     "definition": "in an exact or precise way",
+     "ko": "명확하게",
+     "audio": "https://assets.app.engoo.com/sounds/5O8kjFtToODY4aT7m1jwNe.mpga",
+     "examples": [
+      {
+       "text": "I specifically asked him to finish the project by Monday.",
+       "audio": "https://assets.app.engoo.com/sounds/5njWu3VHk7xk4SuPRBFz3i.mpga"
+      }
+     ]
+    },
+    {
+     "word": "rely",
+     "pos": "Verb",
+     "pron": "rɪˈlaɪ",
+     "definition": "to depend on someone or something for help, money, support, etc.",
+     "ko": "의지하다, 의존하다",
+     "audio": "https://assets.app.engoo.com/sounds/70lNo3F35byhpRbvaYGWRe.mpga",
+     "examples": [
+      {
+       "text": "NASA relies on funding from the US government.",
+       "audio": "https://assets.app.engoo.com/sounds/3GzwGdLt2TRWTmF4p1YEqA.mpga"
+      }
+     ]
+    },
+    {
+     "word": "support",
+     "pos": "Noun",
+     "pron": "səˈpoʊrt",
+     "definition": "approval or encouragement; a person or thing that provides approval or encouragement",
+     "ko": "지원, 지지, 도움",
+     "audio": "https://assets.app.engoo.com/sounds/ZtHHGJ5QBxjyxYTNyr6sypoJnAsIHhtHk370NrRTJrQ.mpga",
+     "examples": [
+      {
+       "text": "I couldn't have done it without the support of my family and friends.",
+       "audio": "https://assets.app.engoo.com/sounds/m3DoLMUwexiYtV4FLbE3N0dIeps0ki0lqG3jvVoS3gl.mpga"
+      },
+      {
+       "text": "She was a great support when I was going through my divorce.",
+       "audio": "https://assets.app.engoo.com/sounds/5uAUtxd2sgOySHt49DeyFX.mpga"
+      }
+     ]
+    },
+    {
+     "word": "creative",
+     "pos": "Adjective",
+     "pron": "kriːˈeɪtɪv",
+     "definition": "involving the use of skill and imagination to produce new things",
+     "ko": "창의적인, 창의력이 있는",
+     "audio": "https://assets.app.engoo.com/sounds/kRWWDuTFm7H9K0i8oVKZ2BOeLzI4EXkgSmQRhAnoCs7.mpga",
+     "examples": [
+      {
+       "text": "I like my job, but sometimes I wish I could do something more creative.",
+       "audio": "https://assets.app.engoo.com/sounds/1bzI73d3m0zgvchYw8HeQx.mpga"
+      }
+     ]
+    },
+    {
+     "word": "replace",
+     "pos": "Verb",
+     "pron": "rɪˈpleɪs",
+     "definition": "to do, use, or have something instead of something else",
+     "ko": "교체하다, 바꾸다, 대체하다, 대신하다",
+     "audio": "https://assets.app.engoo.com/sounds/IkIp0p77kmLHnMf0I0SkMFXDL9Y9KCTf2XSNvyKbMGg.mpga",
+     "examples": [
+      {
+       "text": "Many routine jobs are being replaced by robots.",
+       "audio": "https://assets.app.engoo.com/sounds/1pWyNCUnwE2KhOqf4f9M1h.mpga"
+      }
+     ]
+    }
+   ],
+   "discussion": [
+    "What are your thoughts on Anthropic's findings?",
+    "Are there any tasks you've become reliant on AI for?",
+    "Are you worried about AI affecting your ability to think for yourself?",
+    "What areas of life do you want to protect from AI?",
+    "Do you agree that \"what makes art art is that it is human\"?"
+   ],
+   "furtherDiscussion": [
+    "Do you know anyone who avoids using AI?",
+    "What improvements would you most like to see in AI over the next few years?",
+    "Do you tend to fact-check the answers AI gives you?",
+    "Have you become more or less trusting of AI over time?",
+    "_Learn to think with AI, not just use it._ — Bruno Ruyu. What do you make of this quote?"
+   ],
+   "questions": [
+    {
+     "text": "What are your thoughts on Anthropic's findings?",
+     "section": "Discussion"
+    },
+    {
+     "text": "What areas of life do you want to protect from AI?",
+     "section": "Discussion"
+    },
+    {
+     "text": "What improvements would you most like to see in AI over the next few years?",
+     "section": "Further Discussion"
+    }
+   ]
+  },
+  {
+   "id": "d1e623e2-f8c8-11f1-b20d-7b8c2c7b678b",
+   "title": "Americans Expect to Lose 6 Days to Winter Illnesses",
+   "intro": "This lesson explores survey results on how Americans deal with winter illnesses, including habits, attitudes, and common preventive measures.",
+   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/1gAD1DlPJNTeqjkh49VFxB.jpeg",
+   "contentLevel": 6,
+   "level": "intermediate",
+   "publishedAt": "2026-12-22T17:00:00Z",
+   "url": "https://engoo.com/app/daily-news/article/americans-expect-to-lose-6-days-to-winter-illnesses/0eYj4vjIEfGyDXuMLHtniw",
+   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2eqrpVbjB4y6tZAFOFoDGF.mpga",
+   "paragraphs": [
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Winter brings colder weather and cozy evenings.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4ZGsC1QdPwexCfaIki3TkY.mpga"
+      },
+      {
+       "text": "But many people don't look forward to the winter months at all!",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2kblcntFC2RQBaCY8M9rfu.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "A new survey by Talker Research has found that many Americans dread the winter months because of things like cold weather and winter illnesses.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0CbiPNkEGIEP741sMzSJ7i.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "In fact, almost 50% of participants say they expect to lose six or more days to winter illnesses this year.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/20XUUOO2rpSjqEjgJBQpvm.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "And more than half say that winter illnesses affect their routines — so many of them change their behavior to avoid getting sick.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7gHzKimjDADPCbbnX3Jf0m.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Three-quarters say they cancel plans and avoid public places when they're feeling unwell.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3FISKUk9o3d22oUDcde8Gv.mpga"
+      },
+      {
+       "text": "And almost as many say they're more careful about staying home when they're sick than they were five years ago.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4YzgADL9kSjuW4LANdktQH.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "When asked what they do to stay healthy during the colder months, 60% say they drink a lot of water.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2OSgYzzfS7U1vBJyaR1Rp7.mpga"
+      },
+      {
+       "text": "Just over half say they take vitamins, while 48% say they practice good hygiene.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1O97fNllYxHA2a8AKAMG5q.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The survey also found that people aren't happy when others make them sick!",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/17WgF2wkV5Revi2ZtywYp4.mpga"
+      },
+      {
+       "text": "Nearly half say they've tracked down the person who got them sick — and 17% have even confronted them about it!",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0V0SGCoTJyios9AperlRun.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "But avoiding illness isn't always easy — and not everyone can afford to lose time to being sick.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3C0udOjFj9GUxDjbINN0sT.mpga"
+      },
+      {
+       "text": "In fact, many participants say they often push through an illness instead of resting.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6JkUIuCxpW5fI4JBDKsAfN.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The top reasons given for doing this are caring for a loved one or a pet, believing pushing through is the best way to get better, or not wanting to miss work.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2E4bns7jeKrItiDIGJIVJ9.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "And what do participants want when they're feeling really sick?",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0zxE0atYovv3L8HQYPOEFw.mpga"
+      },
+      {
+       "text": "According to the survey results, a third just want to be left alone!",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6uSnkVgwwV3dA3XppK5BK2.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "However, many say they want their partner to look after them when they're sick.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0CkDdn6uoUatKA3aYCZPOn.mpga"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "dread",
+     "pos": "Verb",
+     "pron": "dred",
+     "definition": "to think about a future event with fear or worry ",
+     "ko": "두려워하다, 무서워하다",
+     "audio": "https://assets.app.engoo.com/sounds/3g4qMRvvNhg9yCPYwcC1TE.mpga",
+     "examples": [
+      {
+       "text": "I'm really dreading my dentist appointment next week. ",
+       "audio": "https://assets.app.engoo.com/sounds/2vGhr4SHjVld17ZVFguZyd.mpga"
+      }
+     ]
+    },
+    {
+     "word": "routine",
+     "pos": "Noun",
+     "pron": "ruːˈtiːn",
+     "definition": "a series of actions regularly followed",
+     "ko": "일상, 일과, 틀",
+     "audio": "https://assets.app.engoo.com/sounds/6TPmN3EirnK4MHJWTgGE9vTXKkn807nm9MM0smVxPwm.mpga",
+     "examples": [
+      {
+       "text": "My morning routine consists of doing some yoga, reading the news and having a cup of coffee.",
+       "audio": "https://assets.app.engoo.com/sounds/3eP8IoDPH7w1WgFBwRsiu6.mpga"
+      }
+     ]
+    },
+    {
+     "word": "hygiene",
+     "pos": "Noun",
+     "pron": "ˈhaɪdʒiːn",
+     "definition": "conditions and practices that help to maintain health and prevent disease",
+     "ko": "위생",
+     "audio": "https://assets.app.engoo.com/sounds/4o1mdsqeBArdz0UjCUva2U.mpga",
+     "examples": [
+      {
+       "text": "The restaurant was shut down due to poor hygiene standards.",
+       "audio": "https://assets.app.engoo.com/sounds/6pKTB2MEauxI7CpYzqLho4.mpga"
+      }
+     ]
+    },
+    {
+     "word": "track down",
+     "pos": "Phrasal Verb",
+     "pron": "træk daʊn",
+     "definition": "to find someone or something after a long or difficult search",
+     "ko": "찾아내다, 색출하다",
+     "audio": "https://assets.app.engoo.com/sounds/6ZK2wZXRM0wEnMWuI6yIhk.mpga",
+     "examples": [
+      {
+       "text": "The airline still hasn't managed to track down my lost luggage.",
+       "audio": "https://assets.app.engoo.com/sounds/3sSk4I377aNiy9bF7VaXCi.mpga"
+      }
+     ]
+    },
+    {
+     "word": "confront",
+     "pos": "Verb",
+     "pron": "kənˈfrʌnt",
+     "definition": "to directly face someone, usually in a challenging or aggressive way",
+     "ko": "직면하다, 맞서다",
+     "audio": "https://assets.app.engoo.com/sounds/57piPKPYqNJeKoE4uvO09H.mpga",
+     "examples": [
+      {
+       "text": "My older brother confronted the bully after school and told him to stop picking on me.",
+       "audio": "https://assets.app.engoo.com/sounds/2714zYrZH7ykbe8cuY1e73.mpga"
+      }
+     ]
+    },
+    {
+     "word": "push through",
+     "pos": "Phrasal Verb",
+     "pron": "pʊʃ θruː",
+     "definition": "to continue doing something despite pain, difficulties, etc.",
+     "ko": "끝까지 해내다, 밀고 나가다",
+     "audio": "https://assets.app.engoo.com/sounds/4pmSDl2QHfQBvAc2AB7VDr.mpga",
+     "examples": [
+      {
+       "text": "We just need to push through and get this part of the project done before Christmas.",
+       "audio": "https://assets.app.engoo.com/sounds/2RwWGsx78vvb5tqRjUfgiT.mpga"
+      }
+     ]
+    }
+   ],
+   "discussion": [
+    "Do you expect to lose a week to winter illness this year?",
+    "Are you more careful about staying home when you're sick these days?",
+    "What do you do to stay healthy during the colder months?",
+    "Do you ever push through when you're sick instead of resting?",
+    "What do you like to do to feel better when you're really sick?"
+   ],
+   "furtherDiscussion": [
+    "Do you dread or look forward to the winter months?",
+    "What aspects of winter do you enjoy?",
+    "How cold does it get where you live?",
+    "What season do you look forward to the most?",
+    "What's the most pleasant time of year where you live?"
+   ],
+   "questions": [
+    {
+     "text": "What do you like to do to feel better when you're really sick?",
+     "section": "Discussion"
+    },
+    {
+     "text": "What do you do to stay healthy during the colder months?",
+     "section": "Discussion"
+    },
+    {
+     "text": "What's the most pleasant time of year where you live?",
+     "section": "Further Discussion"
+    }
+   ]
+  },
+  {
+   "id": "ef238970-fd7f-11f1-8a12-07c5c24dc082",
+   "title": "Role Matters More than Breed in Dog Personalities",
+   "intro": "This lesson explores research showing that a dog's role, not its breed, has a bigger impact on its personality traits and behavior.",
+   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/21Tw5Us6uFnOYoJ4JZ3rBz.jpeg",
+   "contentLevel": 7,
+   "level": "advanced",
+   "publishedAt": "2026-12-22T17:00:00Z",
+   "url": "https://engoo.com/app/daily-news/article/role-matters-more-than-breed-in-dog-personalities/7yOJcP1_EfGKEgfFwk3Agg",
+   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3AhD7SiyhzsrPI5gEELhO7.mpga",
+   "paragraphs": [
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "If you have a dog, you'll know their likes, dislikes, fears and favorite games.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0Oke71bpY5no1oPvP9n4gh.mpga"
+      },
+      {
+       "text": "And while there's no dog in the world exactly like yours, research has found the broad personality categories they all fit into.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4NBRd5dIvhpPIVtjxdlwLb.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "In 2024, researchers from the University of East London used AI to identify five categories of dog personalities — excitable and hyperattached, anxious and fearful, aloof and predatory, reactive and assertive, and calm and agreeable.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/66kuRooh6EFVTVwwMlxnfp.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "In simple language, these describe dogs that often get very excited and look for closeness with their owners; dogs that get scared easily; independent dogs that are more likely to chase things; dogs that are more aggressive; and finally, those that are very relaxed.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5TnWg3cDQtsQD0Quh17FxB.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "A new study led by the same team has now looked at how these personalities are affected by things like a dog's breed, sex, age or weight.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5klgEFObRyiIjpPRIDg7yo.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "They also looked at how old each dog was when the owner got it, whether it was the owner's first dog, whether it lived with other dogs, and the type of role it had — was it a pet, a working dog or a show dog?",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0UVzCmBdEnBoQfPx9Loesq.mpga"
+      },
+      {
+       "text": "Did it help with hunting?",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6VbTtSFjrSyX6g1IJYER1X.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The researchers looked at survey data from the owners of over 7,800 dogs, again with the help of AI.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2Emn8twobROhlJjdrj76Do.mpga"
+      },
+      {
+       "text": "And they found that dogs generally do just have their own personalities, mostly regardless of things like their age or breed.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5ZWsShUD6SplIDEEjLLGJL.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Only their roles seemed to be linked with differences in personality.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/37ZmSyKPpOBb9NeQ6NdQ6O.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Dogs kept only as pets were a little more likely to be anxious or fearful, and slightly more likely to be excitable and attached to their owners.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3DPjd2b8WZqd8C0bd2BoUE.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Show dogs, meanwhile, were slightly more likely to be calm.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2hBFlEhi7IsdiglePYMffB.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The strongest role effect was found among hunting dogs — which were more likely to chase things and be independent.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0xU19vpzMUQmbgJ28byNJi.mpga"
+      },
+      {
+       "text": "No role was linked to dogs being aggressive.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0CJg05Ok0n3b0HNutCIj7t.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "So it seems that, just like with people, personality depends on the dog!",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3vpcOVcSAycfokToyQGMtj.mpga"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "personality",
+     "pos": "Noun",
+     "pron": "ˌpɜrsəˈnælɪti",
+     "definition": "the traits and qualities that determine how a person or animal behaves",
+     "ko": "성격, 인격, 개성",
+     "audio": "https://assets.app.engoo.com/sounds/sBY77Iy6wwMFJjk3DcIQeM8YVH1rdi18C7gSeogIY2i.mpga",
+     "examples": [
+      {
+       "text": "They get along very well, even though they have totally different personalities.",
+       "audio": "https://assets.app.engoo.com/sounds/1cu1dobWLVFiaZm2CVCTMH.mpga"
+      }
+     ]
+    },
+    {
+     "word": "category",
+     "pos": "Noun",
+     "pron": "ˈkætəɡɔːri",
+     "definition": "a division or group of things that have particular features in common",
+     "ko": "범주, 카테고리",
+     "audio": "https://assets.app.engoo.com/sounds/NlqSBoR6NFiHU38mQOc9IvF72YdYXpyodDUwzsSiS4L.mpga",
+     "examples": [
+      {
+       "text": "\"Parasite\" became the first non-English film to win the Best Picture category at the Academy Awards.",
+       "audio": "https://assets.app.engoo.com/sounds/6WLfew2eOyp7Fa0lH4Xt8B.mpga"
+      }
+     ]
+    },
+    {
+     "word": "chase",
+     "pos": "Verb",
+     "pron": "tʃeɪs",
+     "definition": "to follow someone or something and try to catch them or it ",
+     "ko": "뒤쫓다, 추적하다, 추격하다, 추구하다",
+     "audio": "https://assets.app.engoo.com/sounds/nhcu2Yh4YrtS6Xxf8pXlCYGlag9sz9iF4HplCJyzs4Z.mpga",
+     "examples": [
+      {
+       "text": "I had a terrible nightmare in which I was being chased by a giant spider.",
+       "audio": "https://assets.app.engoo.com/sounds/5N5l3keQhEzIqCLSyTgkkH.mpga"
+      }
+     ]
+    },
+    {
+     "word": "aggressive",
+     "pos": "Adjective",
+     "pron": "əˈgrɛsɪv",
+     "definition": "ready or likely to behave in an angry or violent way",
+     "ko": "공격적인",
+     "audio": "https://assets.app.engoo.com/sounds/8WMUrM1sjvAVbzneOEuG5TWQyWrVq5l5AMzWvn0Zrt5.mpga",
+     "examples": [
+      {
+       "text": "Bears can become very aggressive if they sense danger to their cubs.",
+       "audio": "https://assets.app.engoo.com/sounds/7hcm4cQCwwTULetypboFQG.mpga"
+      }
+     ]
+    },
+    {
+     "word": "breed",
+     "pos": "Noun",
+     "pron": "briːd",
+     "definition": "a particular type of animal or plant",
+     "ko": "품종",
+     "audio": "https://assets.app.engoo.com/sounds/40RkSx5ZSKn5I0RPa8LIf6.mpga",
+     "examples": [
+      {
+       "text": "The Dalmatian's spots make it one of the most recognizable breeds in the world.",
+       "audio": "https://assets.app.engoo.com/sounds/76fjavC0qNq7VrxspBeeF4.mpga"
+      }
+     ]
+    },
+    {
+     "word": "hunting",
+     "pos": "Noun",
+     "pron": "ˈhʌntɪŋ",
+     "definition": "the activity of killing wild animals for food or sport",
+     "ko": "사냥",
+     "audio": "https://assets.app.engoo.com/sounds/dG3YS6sn19InppHQBwxq8j4MiMT11P6s5SkgLPtsmUs.mpga",
+     "examples": [
+      {
+       "text": "Labrador retrievers were originally bred for duck hunting.",
+       "audio": "https://assets.app.engoo.com/sounds/6BPYvnPo5YszkrJ1IHBlBi.mpga"
+      }
+     ]
+    }
+   ],
+   "discussion": [
+    "What are your thoughts on the researchers' findings?",
+    "Do you have a dog? Which personality category do they fit into?",
+    "What dog breeds would you consider if you were getting a puppy?",
+    "What are some of the most popular dog breeds in your country?",
+    "What dog breeds tend to have a bad reputation in your country?"
+   ],
+   "furtherDiscussion": [
+    "Do you know anyone with a very badly behaved dog?",
+    "Do you know anyone who has put a lot of effort into training their dog?",
+    "Do you have any friends or family with multiple pets?",
+    "Did you grow up with pets in your house?",
+    "Do you come from a family of animal lovers?"
+   ],
+   "questions": [
+    {
+     "text": "What dog breeds would you consider if you were getting a puppy?",
+     "section": "Discussion"
+    },
+    {
+     "text": "What dog breeds tend to have a bad reputation in your country?",
+     "section": "Discussion"
+    },
+    {
+     "text": "Do you come from a family of animal lovers?",
+     "section": "Further Discussion"
+    }
+   ]
+  },
+  {
+   "id": "2523ded6-fd48-11f1-9c4d-cf4d2616415b",
+   "title": "Japan's Bottled Green Tea Relying on Imports",
+   "intro": "This lesson explores why Japan’s bottled green tea industry is turning to imports, focusing on production decline, rising demand, and labeling rules.",
+   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/7jonkw8OrlvdQJZkUmr2ke.jpeg",
+   "contentLevel": 7,
+   "level": "advanced",
+   "publishedAt": "2026-12-22T17:00:00Z",
+   "url": "https://engoo.com/app/daily-news/article/japans-bottled-green-tea-relying-on-imports/JSPe1v1IEfGcTc9NJhZBWw",
+   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0nqmofIEm4Z93kAfA0zA0B.mpga",
+   "paragraphs": [
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Hot or cold, green tea is one of the most popular drinks in Japan — and a common way to drink it is ready-made in a bottle from a store or a vending machine.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2DP6epjSIOeL9rT9emdifL.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "However, as the amount of tea produced in the country decreases and the price of Japanese tea leaves goes up, bottled tea makers are using more imported tea leaves.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5VH7Ikoec90u7FWFPdDQrX.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Japan's tea production is decreasing because the country's tea farming population is getting older, and there aren't enough young farmers to take over the work.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2bpIdsaXpWoXqZpXtB37EE.mpga"
+      },
+      {
+       "text": "In {{prn:2025 | twenty twenty-five}}, Japan produced just {{prn:75,000 | seventy-five thousand}} metric tons of tea — about {{prn:10,000 | ten thousand}} metric tons less than 15 years earlier.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6R9WjgqVwQPmLpPizXIJ2h.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "But even as Japan's tea production decreases, demand is increasing thanks to the global popularity of matcha — a type of powdered green tea.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2ng1gRWe7bUw0D2PxJ8Z0r.mpga"
+      },
+      {
+       "text": "This is pushing up prices even more.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4uPe0zWBp5KmvpMEsHdppy.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "As a result, drinks companies in Japan are now buying more tea from overseas.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0GBvufZFUDsVRdGQiOYqGY.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Between January and August 2026, about {{prn:4,700 | four thousand and seven hundred}} metric tons of green tea were imported into Japan — already more than all the tea imported during 2025.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2S2xi3hCWbPmEUZ7eCx2C7.mpga"
+      },
+      {
+       "text": "About 90% of imported tea is used to make bottled drinks.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2oFtEW1z0quktA4b40vMIy.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "However, it might not be obvious where the tea in a bottled drink has come from.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2WPqSQ6EyephHRlbR2JFlL.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Under Japan's labeling rules, a product can still be labeled \"green tea (domestic)\" even if it includes some green tea products from other countries.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/518iQzxkq8sV3R1p3hwjjs.mpga"
+      },
+      {
+       "text": "It's only required that the largest percentage of the tea used to make the drink came from Japan.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2Zbe1Xyu4krWROalplQmH1.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "But in July, the government gave Japanese tea Geographical Indication (GI) status.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5UolR1idIlSv2lvZa9NqGE.mpga"
+      },
+      {
+       "text": "GI status guarantees that a product comes from a particular place, and is a way of protecting a local brand.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6oLV3LZrQHcrxrVfB4lsTQ.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "So if bottled green tea has a GI label on it, that means it is made only with tea leaves grown in Japan.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1TRHqtOFpP7U7dHeHtxtBo.mpga"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "imported",
+     "pos": "Adjective",
+     "pron": "ɪmˈpɔːtɪd",
+     "definition": "brought into a country from overseas for sale",
+     "ko": "수입된",
+     "audio": "https://assets.app.engoo.com/sounds/3vCl3QMLYYwXm13bL4Ubef.mpga",
+     "examples": [
+      {
+       "text": "Domestically grown oranges are a lot more expensive than imported ones.",
+       "audio": "https://assets.app.engoo.com/sounds/2AtYcuOmeF50Bnfy8KSNQU.mpga"
+      }
+     ]
+    },
+    {
+     "word": "production",
+     "pos": "Noun",
+     "pron": "prəˈdʌkʃən",
+     "definition": "the process of making a large amount of goods, materials, etc.",
+     "ko": "생산",
+     "audio": "https://assets.app.engoo.com/sounds/6W9SuIEKav7VUHc3sbgUmpCxdOjTTYX970qVvayCXih.mpga",
+     "examples": [
+      {
+       "text": "The Volkswagen Beetle first went into production in 1938.",
+       "audio": "https://assets.app.engoo.com/sounds/5AUFskHQo4Wa4RCCKsPAT0.mpga"
+      }
+     ]
+    },
+    {
+     "word": "overseas",
+     "pos": "Adverb",
+     "pron": "ˌoʊvərˈsiːz",
+     "definition": "in or to another country",
+     "ko": "해외에, 해외로, 해외의",
+     "audio": "https://assets.app.engoo.com/sounds/EJTbuUZhKd5kSjpjxcKTTZ3mig4gPizfs7dTYGL3Cum.mpga",
+     "examples": [
+      {
+       "text": "Netflix started its operations in the United States, but quickly expanded overseas.",
+       "audio": "https://assets.app.engoo.com/sounds/1NRlw6P8IMAuo4A5HVmwCE.mpga"
+      }
+     ]
+    },
+    {
+     "word": "domestic",
+     "pos": "Adjective",
+     "pron": "dəˈmɛstɪk",
+     "definition": "existing or happening within a particular country",
+     "ko": "국내의, 내수의",
+     "audio": "https://assets.app.engoo.com/sounds/RF5TFXphGIU1iAvYVFddN7FojuPhqykv5SwacJUDx8H.mpga",
+     "examples": [
+      {
+       "text": "The government has introduced cheaper rail tickets to boost domestic tourism.",
+       "audio": "https://assets.app.engoo.com/sounds/0n2OsLnItkPxDSRhZQUxYE.mpga"
+      }
+     ]
+    },
+    {
+     "word": "status",
+     "pos": "Noun",
+     "pron": "steɪtəs",
+     "definition": "the official legal position of a person or thing that determines their rights and responsibilities",
+     "ko": "신분, 상태",
+     "audio": "https://assets.app.engoo.com/sounds/5oQ33oLiZee8oZLXbk16LK.mpga",
+     "examples": [
+      {
+       "text": "The new law gives a number of endangered bird species protected status.",
+       "audio": "https://assets.app.engoo.com/sounds/6hy59A7JJDvlhJyrAy8zFG.mpga"
+      }
+     ]
+    },
+    {
+     "word": "guarantee",
+     "pos": "Verb",
+     "pron": "ˌgærənˈtiː",
+     "definition": "to formally promise or make sure that certain conditions will be met relating to a product or service",
+     "ko": "보증하다, 확신하다",
+     "audio": "https://assets.app.engoo.com/sounds/JZVcfBBJmPOzLeyCSh1qil5ouUEISq0ASePUvDaM2Dj.mpga",
+     "examples": [
+      {
+       "text": "The airline guarantees that there will be sufficient time for passengers to catch their connecting flights.",
+       "audio": "https://assets.app.engoo.com/sounds/4Xfvmsi3tTezyb6DzigxvS.mpga"
+      }
+     ]
+    }
+   ],
+   "discussion": [
+    "What are your thoughts on the rise in Japan's green tea imports?",
+    "How often do you buy bottled green tea? Do you have a favorite brand?",
+    "What types of tea do you usually have at home?",
+    "Why do you think matcha has become so popular around the world?",
+    "Are there any matcha-flavored foods or drinks you really like?"
+   ],
+   "furtherDiscussion": [
+    "Do you prefer to start your day with tea or coffee?",
+    "Have your tea-drinking habits changed much over the years?",
+    "Do you know anyone who's very picky about their tea or coffee?",
+    "Is your part of the country famous for any particular foods or drinks?",
+    "Have you ever tried a foreign version of a food or drink from your country? What did you think of it?"
+   ],
+   "questions": [
+    {
+     "text": "What are your thoughts on the rise in Japan's green tea imports?",
+     "section": "Discussion"
+    },
+    {
+     "text": "Why do you think matcha has become so popular around the world?",
+     "section": "Discussion"
+    },
+    {
+     "text": "Have you ever tried a foreign version of a food or drink from your country? What did you think of it?",
+     "section": "Further Discussion"
+    }
+   ]
+  },
+  {
+   "id": "c0a016da-f934-11f1-bb9f-a3d5a67af2f2",
+   "title": "Free 24-Hour Hotline Offers Christmas Carols Sung Live",
+   "intro": "Learn about Dial-A-Carol, a 24-hour hotline run by students who sing live Christmas carols on request, a festive tradition with a long history.",
+   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/1CXCYdgWEXnqR0bEKRoC4W.jpeg",
+   "contentLevel": 7,
+   "level": "advanced",
+   "publishedAt": "2026-12-22T17:00:00Z",
+   "url": "https://engoo.com/app/daily-news/article/free-24-hour-hotline-offers-christmas-carols-sung-live/wKAW2vk0EfG7n6PVpnry8g",
+   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4hPSw2Sz39duTo8Cq8LK3w.mpga",
+   "paragraphs": [
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "No carolers at your door?",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6sjpxlqLK9WWLHlvjgetiO.mpga"
+      },
+      {
+       "text": "No worries!",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7V4NsEjlRUJlMdapqGqODR.mpga"
+      },
+      {
+       "text": "A little holiday cheer is just a phone call away.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/55X0howYPfbikRNHgltpHS.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Every December, students and other volunteers at the University of Illinois Urbana-Champaign run a free 24-hour hotline, singing callers' favorite holiday songs live.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2iTFq1TdjfRGS4GSDeB0gF.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Known as Dial-A-Carol, the service has been a tradition for 66 years.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5Kj8aAwWCccNGu31MPrLoI.mpga"
+      },
+      {
+       "text": "During its busiest season, the hotline received more than 16,000 calls.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2MEhFeRMDxRMOhAMTGphfK.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "\"Christmas is one of my favorite holidays, so doing this gets me into the holiday spirit,\" said Jaden Barney, a 21-year-old student.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6Qnz9sTmxkU1xc9VN4FyXO.mpga"
+      },
+      {
+       "text": "\"But I also tell my family about this and have them call in. And getting to sing to people around the world is pretty fun.\"",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1vqds8eTvfVPLRx9AwIsli.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Dial-A-Carol began in 1960 with Betty Gordon, who worked at the front desk of a university dormitory.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4zD0nitGRE5mht36LNe8x3.mpga"
+      },
+      {
+       "text": "In the early years, students held phones up to record players playing Christmas songs.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/243Y07ujGfjTwtO7NV549n.mpga"
+      },
+      {
+       "text": "As the hotline grew in popularity, it moved to the dormitory lobby, where volunteers now sing live.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2a0FB5Ck91Knmy5uLiFyPz.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Today, a computerized system tracks which countries calls come from.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0cftOEjh759kVO9Ni4CV3V.mpga"
+      },
+      {
+       "text": "The hotline usually receives calls from all 50 US states within the first 24 hours.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7NMILehysRIqCYR53k1c9y.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "No audition or musical background is required, and there's a book containing the lyrics to at least 100 songs.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0ZDWgTYThTDPatgBfEAzln.mpga"
+      },
+      {
+       "text": "If singers don't know a particular song, they sometimes improvise.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0vtgocMi5zBMx26uwSKOdo.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "\"A lot of people would like you to just give their song a try,\" another student, Kaylee Ogle, said.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/01H2BBLIQOXCkHyUCmSUgL.mpga"
+      },
+      {
+       "text": "\"They care more about the effort than the quality of the singing.\"",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0A3Cs88HtWmXp2iCfOiYoz.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "\"Jingle Bells\" is often the most requested song, although this year the volunteers are hoping for 200 requests for \"Last Christmas\" by Wham!",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1G0pWZQc7lRgyydbnA20Ou.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The tradition fills many people with nostalgia, but some callers wonder if the singers are real people.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1K6aayyHTswdVyl19H6EJ8.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "\"I had someone ask me yesterday if I was AI,\" Ogle said, \"so that was interesting.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/14YXAC9Ih3Pb0GUqoifrMP.mpga"
+      },
+      {
+       "text": "They think it's a prerecorded system, but no, it's just us.\"",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4KSQj0PVbqani0hDknsfq9.mpga"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "spirit",
+     "pos": "Noun",
+     "pron": "ˈspɪrɪt",
+     "definition": "a particular mood, atmosphere, attitude, or state of mind",
+     "ko": "기분, 마음, 기운",
+     "audio": "https://assets.app.engoo.com/sounds/3U7fouhS9tj38ar242IqUg.mpga",
+     "examples": [
+      {
+       "text": "The team is in good spirits following their win last weekend.",
+       "audio": "https://assets.app.engoo.com/sounds/3ZvaIWWlh3r02DxBYQSF03.mpga"
+      }
+     ]
+    },
+    {
+     "word": "dormitory",
+     "pos": "Noun",
+     "pron": "ˈdɔːrmɪˌtoʊriː",
+     "definition": "a building containing rooms for students to live in; a bedroom for multiple students at a school, college, etc.",
+     "ko": "기숙사",
+     "audio": "https://assets.app.engoo.com/sounds/smwZbbxyeOouWwz5efWMuXRiQmhVTNHR87YmSdeDDDn.mpga",
+     "examples": [
+      {
+       "text": "I lived in a dormitory on campus during my studies.",
+       "audio": "https://assets.app.engoo.com/sounds/1y0aZNQUHPwF6HzedRXuqG.mpga"
+      }
+     ]
+    },
+    {
+     "word": "lobby",
+     "pos": "Noun",
+     "pron": "ˈlɑːbiː",
+     "definition": "a large open room inside the entrance of a hotel or public building",
+     "ko": "로비",
+     "audio": "https://assets.app.engoo.com/sounds/wmQLjyQSEioOXsO7x2worOuO4LOfjbIGFTLPC3W1O8q.mpga",
+     "examples": [
+      {
+       "text": "I'll be waiting in the lobby for you.",
+       "audio": "https://assets.app.engoo.com/sounds/gPKbfhjWV7zCj0xjF4MKA5UjHxkl5OdNzBY3NME9mWm.mpga"
+      }
+     ]
+    },
+    {
+     "word": "audition",
+     "pos": "Noun",
+     "pron": "ɔːˈdɪʃn",
+     "definition": "a short performance given by an actor, singer, etc. to show that they are suitable for a part in a movie, play, etc.",
+     "ko": "오디션",
+     "audio": "https://assets.app.engoo.com/sounds/0ABztd4SesfVijXNEyCFyv.mpga",
+     "examples": [
+      {
+       "text": "Auditions for the lead role will be held next week.",
+       "audio": "https://assets.app.engoo.com/sounds/6mzOryUKEnTqhqPJYKcw5H.mpga"
+      }
+     ]
+    },
+    {
+     "word": "nostalgia",
+     "pos": "Noun",
+     "pron": "nɑːˈstældʒiːə",
+     "definition": "a feeling of longing or love for a time in the past",
+     "ko": "향수",
+     "audio": "https://assets.app.engoo.com/sounds/RqlEGgY2xNnwaME3RlivD5QBAZRyd7PWES8m1Pm55bD.mpga",
+     "examples": [
+      {
+       "text": "Whenever I hear this song, I feel a pang of nostalgia for my high school days.",
+       "audio": "https://assets.app.engoo.com/sounds/1alcslRDP92Vi68DoVHXyk.mpga"
+      }
+     ]
+    },
+    {
+     "word": "improvise",
+     "pos": "Verb",
+     "pron": "ˈɪmprəˌvaɪz",
+     "definition": "to create and play music, acting dialogue, etc. without writing or preparing first",
+     "ko": "임시변통하다, 즉흥적으로 하다",
+     "audio": "https://assets.app.engoo.com/sounds/dTYcCOo0XAPbg8sBR4jEBdnFE1BsCQoQLxh8f9WfiwQ.mpga",
+     "examples": [
+      {
+       "text": "Jazz musician Charlie Parker was famous for his ability to improvise.",
+       "audio": "https://assets.app.engoo.com/sounds/5Gg8rGKZJFrBNTxheEy3dh.mpga"
+      }
+     ]
+    }
+   ],
+   "discussion": [
+    "What are your thoughts on the Dial-A-Carol tradition?",
+    "Why do you think the service has remained popular for so long?",
+    "What Christmas songs or carols do you like?",
+    "What Christmas songs are particularly popular in your country?",
+    "If you could celebrate Christmas anywhere in the world, where would it be?"
+   ],
+   "furtherDiscussion": [
+    "Are you a good singer? Have you ever sung in front of a large audience?",
+    "How good are you at remembering song lyrics?",
+    "Who among your friends and family has the best singing voice?",
+    "What are some of the catchiest songs you've ever heard?",
+    "Are there any songs that always annoy you when they come on?"
+   ],
+   "questions": [
+    {
+     "text": "Why do you think the service has remained popular for so long?",
+     "section": "Discussion"
+    },
+    {
+     "text": "What Christmas songs are particularly popular in your country?",
+     "section": "Discussion"
+    },
+    {
+     "text": "What are some of the catchiest songs you've ever heard?",
+     "section": "Further Discussion"
+    }
+   ]
+  },
   {
    "id": "0ec8aefe-f8a3-11f1-bdbe-d32f6cc6caa4",
    "title": "75% of Travelers Visited a New Place in 2026",
@@ -248,235 +1477,6 @@
    ]
   },
   {
-   "id": "90758a8c-facc-11f1-94fe-8b58bb7ec3b8",
-   "title": "Hokusai's _Great Wave_ Print Sells for Record $2.9 Million",
-   "intro": "This lesson explores the record-breaking sale of Hokusai's \"The Great Wave\" print, its history, production, and global artistic influence.",
-   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/0UrVAjz87aITkEJXMgbvnS.jpeg",
-   "contentLevel": 6,
-   "level": "intermediate",
-   "publishedAt": "2026-12-21T17:00:00Z",
-   "url": "https://engoo.com/app/daily-news/article/hokusais-great-wave-print-sells-for-record-2-9-million/kHWKjPrMEfGU_otYu37DuA",
-   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0Ob1hq16P3CSJbogWujxJ6.mpga",
-   "paragraphs": [
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "An early print of _Under the Wave off Kanagawa_ by Katsushika Hokusai has sold at auction for a record $2.9 million.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5PxVhaTahqjGZIMaCRhBgm.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The _ukiyo-e_ woodblock print, also known as _The Great Wave_, was sold on December 11 by auction house Audap & Associés in Paris to an unnamed buyer.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6lY9D9YoLrQTTm82M90qCp.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The print, which had been kept in a private collection in France for many years, is believed to be one of the earliest impressions of Hokusai's most famous image.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3nZFd0qApjjvmwmgg2rkmI.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Before the auction, it was expected to sell for around $650,000.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7XrVtJHBpesClRu0oA1LeU.mpga"
-      },
-      {
-       "text": "Instead, it sold for the highest ever price for a Japanese print.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1MOrdcBJVyVcNb3Qn9CC7g.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Hokusai created the original woodblock image in the early 1830s as part of his _Thirty-Six Views of Mount Fuji_ series.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4b9Qo5ly9CF9gsy22jhj5q.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "At the time, he was already over 70 years old and had no money, having lost all his savings paying off his grandson's gambling debts.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0TJTeDguZ64zlwda48VFnf.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "When his prints were originally sold, they would have cost about the same as a cheap meal.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2jVpI1laV4PeEh9Q03nlEf.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "However, _The Great Wave_ was very popular, and about 8,000 prints were made from Hokusai's original woodblocks.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/38VdtFRH4eEuPMmqtExKFs.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Over time, repeated printings cause woodblocks to wear down, so the images taken from them become less clear.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5LDwJXBpWAYnQd7wh1w70V.mpga"
-      },
-      {
-       "text": "But because the print sold in Paris is believed to have been among the first taken from Hokusai's woodblocks, it looks very sharp.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5jjH7ShpDJVaONH8PZqt7K.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "_The Great Wave_ and other works by Hokusai are said to have been a big influence on European artists such as Vincent van Gogh and Claude Monet.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5elxjx7hi2AyHAmrgZ5g8x.mpga"
-      }
-     ]
-    }
-   ],
-   "vocab": [
-    {
-     "word": "woodblock",
-     "pos": "Noun",
-     "pron": "ˈwʊdblɑːk",
-     "definition": "a block of wood that has an image cut into it, from which prints are made",
-     "ko": "",
-     "audio": "",
-     "examples": [
-      {
-       "text": "Woodblock printing became very popular in Japan during the Edo period.",
-       "audio": ""
-      }
-     ]
-    },
-    {
-     "word": "impression",
-     "pos": "Noun",
-     "pron": "ɪmˈpreʃn",
-     "definition": "a print taken from a woodblock, engraving, etc.",
-     "ko": "",
-     "audio": "",
-     "examples": [
-      {
-       "text": "Early impressions of the image can be worth up to $20,000.",
-       "audio": ""
-      }
-     ]
-    },
-    {
-     "word": "original",
-     "pos": "Noun",
-     "pron": "əˈrɪdʒənl",
-     "definition": "the first form of something that is not a copy",
-     "ko": "원본, 원조",
-     "audio": "https://assets.app.engoo.com/sounds/2gnuShXYjXsje3KLArtsr3.mpga",
-     "examples": [
-      {
-       "text": "The original, along with several other paintings, was lost in a fire in the 1840s.",
-       "audio": "https://assets.app.engoo.com/sounds/6MoBqaNyFUJ92FAh8VRlwb.mpga"
-      }
-     ]
-    },
-    {
-     "word": "wear down",
-     "pos": "Phrasal Verb",
-     "pron": "wer daʊn",
-     "definition": "to become damaged over time",
-     "ko": "",
-     "audio": "",
-     "examples": [
-      {
-       "text": "The carpet in the hallway has worn down completely.",
-       "audio": ""
-      }
-     ]
-    },
-    {
-     "word": "sharp",
-     "pos": "Adjective",
-     "pron": "ʃɑːrp",
-     "definition": "having a clear outline or detail",
-     "ko": "",
-     "audio": "",
-     "examples": [
-      {
-       "text": "This TV has 8K resolution, so it has an extremely sharp image.",
-       "audio": ""
-      }
-     ]
-    },
-    {
-     "word": "influence",
-     "pos": "Noun",
-     "pron": "ˈɪnfluːəns",
-     "definition": "the power to affect the behavior, development, etc. of someone or something, or the effect itself; a person or thing with such power",
-     "ko": "영향, 영향력",
-     "audio": "https://assets.app.engoo.com/sounds/l8vS6zaboGG7fwfJH96A8bTGxvwq0YoqxLjwEpZtOsi.mpga",
-     "examples": [
-      {
-       "text": "Elvis had a big influence on American pop music.",
-       "audio": "https://assets.app.engoo.com/sounds/VX3KbV3Gu03S0GVbPAgLxlCzKEfo4H1Qfk26iyp50Ye.mpga"
-      },
-      {
-       "text": "I think Sarah's new friends are a bad influence on her.",
-       "audio": "https://assets.app.engoo.com/sounds/7gW0dTgtLLBgqtLSirzq50.mpga"
-      }
-     ]
-    }
-   ],
-   "discussion": [
-    "What are your thoughts on the record-breaking price paid for Hokusai's print?",
-    "Have you seen any copies of _The Great Wave_ in person?",
-    "Who are some of your country's most important artists?",
-    "What famous artworks have you seen in person? Which would you like to see?",
-    "Would you collect art if you were a multi-millionaire?"
-   ],
-   "furtherDiscussion": [
-    "Do you have any artistic skills? What artistic skills would you like to learn?",
-    "Do you have a lot of art at home? What are your favorite pieces?",
-    "When was the last time you bought a piece of art? What made you want it?",
-    "Do you like going to artisan markets?",
-    "Do you like visiting museums and art galleries when you travel?"
-   ],
-   "questions": [
-    {
-     "text": "What are your thoughts on the record-breaking price paid for Hokusai's print?",
-     "section": "Discussion"
-    },
-    {
-     "text": "What famous artworks have you seen in person? Which would you like to see?",
-     "section": "Discussion"
-    },
-    {
-     "text": "Do you have any artistic skills? What artistic skills would you like to learn?",
-     "section": "Further Discussion"
-    }
-   ]
-  },
-  {
    "id": "e39fea56-f89f-11f1-9b97-27b82ae925a8",
    "title": "New 'Frameless' Cinema to Open in Tokyo",
    "intro": "Learn about Tokyo's upcoming frameless cinema, using immersive screens, high-resolution visuals, and new technology to transform the movie experience.",
@@ -611,7 +1611,7 @@
      "pos": "Noun",
      "pron": "ˌrezəˈluːʃn",
      "definition": "the level of detail that a screen, printer, etc. can produce",
-     "ko": "",
+     "ko": "해상도",
      "audio": "https://assets.app.engoo.com/sounds/4O4STAQirjsqRVxPFTgTk0.mpga",
      "examples": [
       {
@@ -653,7 +1653,7 @@
      "pos": "Noun",
      "pron": "ˈækʃn",
      "definition": "exciting or interesting activity",
-     "ko": "",
+     "ko": "액션",
      "audio": "https://assets.app.engoo.com/sounds/3q9GGGdDNF0fE6AmUCnq4b.mpga",
      "examples": [
       {
@@ -688,6 +1688,235 @@
     },
     {
      "text": "What movies do you never get tired of watching?",
+     "section": "Further Discussion"
+    }
+   ]
+  },
+  {
+   "id": "90758a8c-facc-11f1-94fe-8b58bb7ec3b8",
+   "title": "Hokusai's _Great Wave_ Print Sells for Record $2.9 Million",
+   "intro": "This lesson explores the record-breaking sale of Hokusai's \"The Great Wave\" print, its history, production, and global artistic influence.",
+   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/0UrVAjz87aITkEJXMgbvnS.jpeg",
+   "contentLevel": 6,
+   "level": "intermediate",
+   "publishedAt": "2026-12-21T17:00:00Z",
+   "url": "https://engoo.com/app/daily-news/article/hokusais-great-wave-print-sells-for-record-2-9-million/kHWKjPrMEfGU_otYu37DuA",
+   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0Ob1hq16P3CSJbogWujxJ6.mpga",
+   "paragraphs": [
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "An early print of _Under the Wave off Kanagawa_ by Katsushika Hokusai has sold at auction for a record $2.9 million.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5PxVhaTahqjGZIMaCRhBgm.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The _ukiyo-e_ woodblock print, also known as _The Great Wave_, was sold on December 11 by auction house Audap & Associés in Paris to an unnamed buyer.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6lY9D9YoLrQTTm82M90qCp.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The print, which had been kept in a private collection in France for many years, is believed to be one of the earliest impressions of Hokusai's most famous image.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3nZFd0qApjjvmwmgg2rkmI.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Before the auction, it was expected to sell for around $650,000.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7XrVtJHBpesClRu0oA1LeU.mpga"
+      },
+      {
+       "text": "Instead, it sold for the highest ever price for a Japanese print.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1MOrdcBJVyVcNb3Qn9CC7g.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Hokusai created the original woodblock image in the early 1830s as part of his _Thirty-Six Views of Mount Fuji_ series.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4b9Qo5ly9CF9gsy22jhj5q.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "At the time, he was already over 70 years old and had no money, having lost all his savings paying off his grandson's gambling debts.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0TJTeDguZ64zlwda48VFnf.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "When his prints were originally sold, they would have cost about the same as a cheap meal.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2jVpI1laV4PeEh9Q03nlEf.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "However, _The Great Wave_ was very popular, and about 8,000 prints were made from Hokusai's original woodblocks.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/38VdtFRH4eEuPMmqtExKFs.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Over time, repeated printings cause woodblocks to wear down, so the images taken from them become less clear.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5LDwJXBpWAYnQd7wh1w70V.mpga"
+      },
+      {
+       "text": "But because the print sold in Paris is believed to have been among the first taken from Hokusai's woodblocks, it looks very sharp.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5jjH7ShpDJVaONH8PZqt7K.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "_The Great Wave_ and other works by Hokusai are said to have been a big influence on European artists such as Vincent van Gogh and Claude Monet.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5elxjx7hi2AyHAmrgZ5g8x.mpga"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "woodblock",
+     "pos": "Noun",
+     "pron": "ˈwʊdblɑːk",
+     "definition": "a block of wood that has an image cut into it, from which prints are made",
+     "ko": "목판",
+     "audio": "",
+     "examples": [
+      {
+       "text": "Woodblock printing became very popular in Japan during the Edo period.",
+       "audio": ""
+      }
+     ]
+    },
+    {
+     "word": "impression",
+     "pos": "Noun",
+     "pron": "ɪmˈpreʃn",
+     "definition": "a print taken from a woodblock, engraving, etc.",
+     "ko": "쇄, 인쇄물",
+     "audio": "",
+     "examples": [
+      {
+       "text": "Early impressions of the image can be worth up to $20,000.",
+       "audio": ""
+      }
+     ]
+    },
+    {
+     "word": "original",
+     "pos": "Noun",
+     "pron": "əˈrɪdʒənl",
+     "definition": "the first form of something that is not a copy",
+     "ko": "원본, 원조",
+     "audio": "https://assets.app.engoo.com/sounds/2gnuShXYjXsje3KLArtsr3.mpga",
+     "examples": [
+      {
+       "text": "The original, along with several other paintings, was lost in a fire in the 1840s.",
+       "audio": "https://assets.app.engoo.com/sounds/6MoBqaNyFUJ92FAh8VRlwb.mpga"
+      }
+     ]
+    },
+    {
+     "word": "wear down",
+     "pos": "Phrasal Verb",
+     "pron": "wer daʊn",
+     "definition": "to become damaged over time",
+     "ko": "마모되다, 닳다, 헐어지다",
+     "audio": "",
+     "examples": [
+      {
+       "text": "The carpet in the hallway has worn down completely.",
+       "audio": ""
+      }
+     ]
+    },
+    {
+     "word": "sharp",
+     "pos": "Adjective",
+     "pron": "ʃɑːrp",
+     "definition": "having a clear outline or detail",
+     "ko": "선명한, 뚜렷한",
+     "audio": "",
+     "examples": [
+      {
+       "text": "This TV has 8K resolution, so it has an extremely sharp image.",
+       "audio": ""
+      }
+     ]
+    },
+    {
+     "word": "influence",
+     "pos": "Noun",
+     "pron": "ˈɪnfluːəns",
+     "definition": "the power to affect the behavior, development, etc. of someone or something, or the effect itself; a person or thing with such power",
+     "ko": "영향, 영향력",
+     "audio": "https://assets.app.engoo.com/sounds/l8vS6zaboGG7fwfJH96A8bTGxvwq0YoqxLjwEpZtOsi.mpga",
+     "examples": [
+      {
+       "text": "Elvis had a big influence on American pop music.",
+       "audio": "https://assets.app.engoo.com/sounds/VX3KbV3Gu03S0GVbPAgLxlCzKEfo4H1Qfk26iyp50Ye.mpga"
+      },
+      {
+       "text": "I think Sarah's new friends are a bad influence on her.",
+       "audio": "https://assets.app.engoo.com/sounds/7gW0dTgtLLBgqtLSirzq50.mpga"
+      }
+     ]
+    }
+   ],
+   "discussion": [
+    "What are your thoughts on the record-breaking price paid for Hokusai's print?",
+    "Have you seen any copies of _The Great Wave_ in person?",
+    "Who are some of your country's most important artists?",
+    "What famous artworks have you seen in person? Which would you like to see?",
+    "Would you collect art if you were a multi-millionaire?"
+   ],
+   "furtherDiscussion": [
+    "Do you have any artistic skills? What artistic skills would you like to learn?",
+    "Do you have a lot of art at home? What are your favorite pieces?",
+    "When was the last time you bought a piece of art? What made you want it?",
+    "Do you like going to artisan markets?",
+    "Do you like visiting museums and art galleries when you travel?"
+   ],
+   "questions": [
+    {
+     "text": "What are your thoughts on the record-breaking price paid for Hokusai's print?",
+     "section": "Discussion"
+    },
+    {
+     "text": "What famous artworks have you seen in person? Which would you like to see?",
+     "section": "Discussion"
+    },
+    {
+     "text": "Do you have any artistic skills? What artistic skills would you like to learn?",
      "section": "Further Discussion"
     }
    ]
@@ -3163,6 +4392,239 @@
    ]
   },
   {
+   "id": "4547df60-f7a7-11f1-804f-c359195b7d4b",
+   "title": "_Arashi_ Is Japan's Kanji of the Year",
+   "intro": "Explore why the kanji for \"storm\" was chosen as Japan's Kanji of the Year, reflecting major events, weather, and social issues in 2026.",
+   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/0zbKKV8TDVXedUpMEynTfz.jpeg",
+   "contentLevel": 6,
+   "level": "intermediate",
+   "publishedAt": "2026-12-18T16:02:02Z",
+   "url": "https://engoo.com/app/daily-news/article/arashi-is-japans-kanji-of-the-year/RUffYPenEfGAT8NZGVt9Sw",
+   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4s4BHgA1O6wTmoqQh1igSu.mpga",
+   "paragraphs": [
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The character for _arashi_, meaning \"storm,\" has been chosen as Japan's Kanji of the Year for 2026.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4CWfwWXwBmdUJICFxV9mus.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Since 1995, a kanji character that best represents the events and trends of each year has been chosen in a vote run by the Japan Kanji Aptitude Testing Foundation.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1JMtXO7ZAJEU69J6RHIcwQ.mpga"
+      },
+      {
+       "text": "Almost 220,000 people voted this year, and _arashi_ was chosen by over 45,000 people.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4cvjp88DB7M6OfCASdaVfy.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "_Arashi_, which has never been chosen before, was a popular choice for a number of reasons.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/47AANXNvGsz6Fj8s8bdkUM.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "One is that in June, a popular Japanese boy band called Arashi broke up after 26 years together.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6MURANOllSxUzwnvk9sovj.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "But also there were many rainstorms and typhoons in Japan this year.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7dx6wTJ0hQk2zqHWS9yTVG.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Voters also said that problems such as rising prices, data leaks from many companies, and war in the Middle East made the year feel stormy.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5QqtlbLQ6jBhK4Ii0MWAB0.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The second most popular kanji this year, with over 17,000 votes, was _ko_, or \"high,\" which was also chosen because of high prices, as well as high temperatures caused by climate change.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/45N4UQIAQXRpxFYipXNjaY.mpga"
+      },
+      {
+       "text": "And the third most popular kanji, with over {{prn:11,500 | eleven thousand and five hundred}} votes, was _{{prn:ame | ah meh}}_, or \"rain.\"",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4x71ajYFuwKDF2pUrwvmID.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "This year's winning kanji was announced on December 14 at Kiyomizu-dera temple in Kyoto.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7Pm4Z4GTTTXwcAD6RFKPNc.mpga"
+      },
+      {
+       "text": "The temple's chief priest, Seihan Mori, wrote the kanji on a large piece of washi paper using a giant calligraphy brush.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1RKQhmj1oKYdis8R2IfddR.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Mori said it had been a stormy year, but that he hoped for peace in 2027.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6wbDT9sC3wIZ83o535aQ8W.mpga"
+      },
+      {
+       "text": "When asked about the boy band Arashi, he said he didn't know much about them.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/21VALJ4cUDGsvu5igpB59u.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Last year's Kanji of the Year was _kuma_, or \"bear,\" which was chosen because of a record number of bear attacks and sightings.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2IInNdaUoZ05cmsGh44ssA.mpga"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "character",
+     "pos": "Noun",
+     "pron": "ˈkærɪktər",
+     "definition": "a letter or other symbol that is written or printed",
+     "ko": "글자, 부호",
+     "audio": "https://assets.app.engoo.com/sounds/KLBf0aUOAa4QjRS4EUJTTfzHfVwwPoj1h2QZdWuRWns.mpga",
+     "examples": [
+      {
+       "text": "Your password must be at least eight characters.",
+       "audio": "https://assets.app.engoo.com/sounds/5PHMbbdNIZLaUTQup5aOTT.mpga"
+      }
+     ]
+    },
+    {
+     "word": "represent",
+     "pos": "Verb",
+     "pron": "ˌrɛprɪˈzɛnt",
+     "definition": "to be a symbol or sign of something",
+     "ko": "나타내다, 상징하다, 대표하다, 해당하다",
+     "audio": "https://assets.app.engoo.com/sounds/WDlRQiZbkAh51iL9kSIcZX5xBqYgmtfXAZkSCzw5wt0.mpga",
+     "examples": [
+      {
+       "text": "To many, the Statue of Liberty represents freedom.",
+       "audio": "https://assets.app.engoo.com/sounds/1hKfDmDJWd7HikHKsDOHHF.mpga"
+      }
+     ]
+    },
+    {
+     "word": "leak",
+     "pos": "Noun",
+     "pron": "liːk",
+     "definition": "an act of sharing secret or private information ",
+     "ko": "유출, 누설",
+     "audio": "https://assets.app.engoo.com/sounds/18pdlLKUYB8zGsFgTybYgF.mpga",
+     "examples": [
+      {
+       "text": "The leak about the merger caused stock prices to soar.",
+       "audio": "https://assets.app.engoo.com/sounds/10VnfvAt9xia7thbJFivbT.mpga"
+      }
+     ]
+    },
+    {
+     "word": "temple",
+     "pos": "Noun",
+     "pron": "ˈtɛmpəl",
+     "definition": "a building where people go to pray or worship in some religions",
+     "ko": "절, 신전, 사원, 사찰",
+     "audio": "https://assets.app.engoo.com/sounds/E8ffVsbTC153jTHuaDwZrKakeBSd61beT8pNM8Koo48.mpga",
+     "examples": [
+      {
+       "text": "Japan has some of the most beautiful temples in the world.",
+       "audio": "https://assets.app.engoo.com/sounds/AhDeOjNTuaz26CRXZYzNe8eJH72oPrw8v93LQddsAes.mpga"
+      }
+     ]
+    },
+    {
+     "word": "priest",
+     "pos": "Noun",
+     "pron": "priːst",
+     "definition": "a person trained to perform official tasks in a particular religion",
+     "ko": "성직자, 사제, 신부, 목사, 승려",
+     "audio": "https://assets.app.engoo.com/sounds/eH3HpbWIy6I5qDHGmnLWTgUsgskGfpFQXrULlfbKKE4.mpga",
+     "examples": [
+      {
+       "text": "The priest gave a blessing to the newlyweds before they exchanged vows.",
+       "audio": "https://assets.app.engoo.com/sounds/5ukeCPR3N5xpK0nGZn47qh.mpga"
+      }
+     ]
+    },
+    {
+     "word": "sighting",
+     "pos": "Noun",
+     "pron": "ˈsaɪtɪŋ",
+     "definition": "an instance of seeing something, especially something unusual or rare",
+     "ko": "목격, 관측",
+     "audio": "https://assets.app.engoo.com/sounds/cKjTdyTg5oFV0Yo5DjhezHAjap20SrDuMIjCIqwpFfh.mpga",
+     "examples": [
+      {
+       "text": "Bear sightings are very rare in this part of the country.",
+       "audio": "https://assets.app.engoo.com/sounds/6aZUKj9Vq9at9Uy0GuIhfa.mpga"
+      }
+     ]
+    }
+   ],
+   "discussion": [
+    "What are your thoughts on Japan's Kanji of the Year for 2026?",
+    "If you were to choose one word to describe 2026, what would it be?",
+    "Was 2026 a particularly eventful year for you?",
+    "Do you think 2027 will be a more peaceful year?",
+    "Are you generally optimistic about the year ahead?"
+   ],
+   "furtherDiscussion": [
+    "Has this year gone by particularly quickly for you?",
+    "Did you get around to doing everything you'd hoped to do this year?",
+    "Is there anything you wish you'd done differently this year?",
+    "Do you have any goals or plans for next year?",
+    "If you could go back and relive one year of your life, what would it be?"
+   ],
+   "questions": [
+    {
+     "text": "What are your thoughts on Japan's Kanji of the Year for 2026?",
+     "section": "Discussion"
+    },
+    {
+     "text": "If you were to choose one word to describe 2026, what would it be?",
+     "section": "Discussion"
+    },
+    {
+     "text": "If you could go back and relive one year of your life, what would it be?",
+     "section": "Further Discussion"
+    }
+   ]
+  },
+  {
    "id": "fdeca87a-f89c-11f1-bc38-13f269c766f1",
    "title": "This Smart Mirror Helps You Pick a Hairstyle!",
    "intro": "Explore how a smart mirror in Japan uses AI to help salon customers choose and preview new hairstyles and hair products before making a change.",
@@ -3404,475 +4866,6 @@
    ]
   },
   {
-   "id": "4547df60-f7a7-11f1-804f-c359195b7d4b",
-   "title": "_Arashi_ Is Japan's Kanji of the Year",
-   "intro": "Explore why the kanji for \"storm\" was chosen as Japan's Kanji of the Year, reflecting major events, weather, and social issues in 2026.",
-   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/0zbKKV8TDVXedUpMEynTfz.jpeg",
-   "contentLevel": 6,
-   "level": "intermediate",
-   "publishedAt": "2026-12-18T16:02:02Z",
-   "url": "https://engoo.com/app/daily-news/article/arashi-is-japans-kanji-of-the-year/RUffYPenEfGAT8NZGVt9Sw",
-   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4s4BHgA1O6wTmoqQh1igSu.mpga",
-   "paragraphs": [
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The character for _arashi_, meaning \"storm,\" has been chosen as Japan's Kanji of the Year for 2026.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4CWfwWXwBmdUJICFxV9mus.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Since 1995, a kanji character that best represents the events and trends of each year has been chosen in a vote run by the Japan Kanji Aptitude Testing Foundation.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1JMtXO7ZAJEU69J6RHIcwQ.mpga"
-      },
-      {
-       "text": "Almost 220,000 people voted this year, and _arashi_ was chosen by over 45,000 people.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4cvjp88DB7M6OfCASdaVfy.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "_Arashi_, which has never been chosen before, was a popular choice for a number of reasons.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/47AANXNvGsz6Fj8s8bdkUM.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "One is that in June, a popular Japanese boy band called Arashi broke up after 26 years together.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6MURANOllSxUzwnvk9sovj.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "But also there were many rainstorms and typhoons in Japan this year.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7dx6wTJ0hQk2zqHWS9yTVG.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Voters also said that problems such as rising prices, data leaks from many companies, and war in the Middle East made the year feel stormy.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5QqtlbLQ6jBhK4Ii0MWAB0.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The second most popular kanji this year, with over 17,000 votes, was _ko_, or \"high,\" which was also chosen because of high prices, as well as high temperatures caused by climate change.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/45N4UQIAQXRpxFYipXNjaY.mpga"
-      },
-      {
-       "text": "And the third most popular kanji, with over {{prn:11,500 | eleven thousand and five hundred}} votes, was _{{prn:ame | ah meh}}_, or \"rain.\"",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4x71ajYFuwKDF2pUrwvmID.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "This year's winning kanji was announced on December 14 at Kiyomizu-dera temple in Kyoto.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7Pm4Z4GTTTXwcAD6RFKPNc.mpga"
-      },
-      {
-       "text": "The temple's chief priest, Seihan Mori, wrote the kanji on a large piece of washi paper using a giant calligraphy brush.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1RKQhmj1oKYdis8R2IfddR.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Mori said it had been a stormy year, but that he hoped for peace in 2027.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6wbDT9sC3wIZ83o535aQ8W.mpga"
-      },
-      {
-       "text": "When asked about the boy band Arashi, he said he didn't know much about them.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/21VALJ4cUDGsvu5igpB59u.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Last year's Kanji of the Year was _kuma_, or \"bear,\" which was chosen because of a record number of bear attacks and sightings.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2IInNdaUoZ05cmsGh44ssA.mpga"
-      }
-     ]
-    }
-   ],
-   "vocab": [
-    {
-     "word": "character",
-     "pos": "Noun",
-     "pron": "ˈkærɪktər",
-     "definition": "a letter or other symbol that is written or printed",
-     "ko": "글자, 부호",
-     "audio": "https://assets.app.engoo.com/sounds/KLBf0aUOAa4QjRS4EUJTTfzHfVwwPoj1h2QZdWuRWns.mpga",
-     "examples": [
-      {
-       "text": "Your password must be at least eight characters.",
-       "audio": "https://assets.app.engoo.com/sounds/5PHMbbdNIZLaUTQup5aOTT.mpga"
-      }
-     ]
-    },
-    {
-     "word": "represent",
-     "pos": "Verb",
-     "pron": "ˌrɛprɪˈzɛnt",
-     "definition": "to be a symbol or sign of something",
-     "ko": "나타내다, 상징하다, 대표하다, 해당하다",
-     "audio": "https://assets.app.engoo.com/sounds/WDlRQiZbkAh51iL9kSIcZX5xBqYgmtfXAZkSCzw5wt0.mpga",
-     "examples": [
-      {
-       "text": "To many, the Statue of Liberty represents freedom.",
-       "audio": "https://assets.app.engoo.com/sounds/1hKfDmDJWd7HikHKsDOHHF.mpga"
-      }
-     ]
-    },
-    {
-     "word": "leak",
-     "pos": "Noun",
-     "pron": "liːk",
-     "definition": "an act of sharing secret or private information ",
-     "ko": "유출, 누설",
-     "audio": "https://assets.app.engoo.com/sounds/18pdlLKUYB8zGsFgTybYgF.mpga",
-     "examples": [
-      {
-       "text": "The leak about the merger caused stock prices to soar.",
-       "audio": "https://assets.app.engoo.com/sounds/10VnfvAt9xia7thbJFivbT.mpga"
-      }
-     ]
-    },
-    {
-     "word": "temple",
-     "pos": "Noun",
-     "pron": "ˈtɛmpəl",
-     "definition": "a building where people go to pray or worship in some religions",
-     "ko": "절, 신전, 사원, 사찰",
-     "audio": "https://assets.app.engoo.com/sounds/E8ffVsbTC153jTHuaDwZrKakeBSd61beT8pNM8Koo48.mpga",
-     "examples": [
-      {
-       "text": "Japan has some of the most beautiful temples in the world.",
-       "audio": "https://assets.app.engoo.com/sounds/AhDeOjNTuaz26CRXZYzNe8eJH72oPrw8v93LQddsAes.mpga"
-      }
-     ]
-    },
-    {
-     "word": "priest",
-     "pos": "Noun",
-     "pron": "priːst",
-     "definition": "a person trained to perform official tasks in a particular religion",
-     "ko": "성직자, 사제, 신부, 목사, 승려",
-     "audio": "https://assets.app.engoo.com/sounds/eH3HpbWIy6I5qDHGmnLWTgUsgskGfpFQXrULlfbKKE4.mpga",
-     "examples": [
-      {
-       "text": "The priest gave a blessing to the newlyweds before they exchanged vows.",
-       "audio": "https://assets.app.engoo.com/sounds/5ukeCPR3N5xpK0nGZn47qh.mpga"
-      }
-     ]
-    },
-    {
-     "word": "sighting",
-     "pos": "Noun",
-     "pron": "ˈsaɪtɪŋ",
-     "definition": "an instance of seeing something, especially something unusual or rare",
-     "ko": "목격, 관측",
-     "audio": "https://assets.app.engoo.com/sounds/cKjTdyTg5oFV0Yo5DjhezHAjap20SrDuMIjCIqwpFfh.mpga",
-     "examples": [
-      {
-       "text": "Bear sightings are very rare in this part of the country.",
-       "audio": "https://assets.app.engoo.com/sounds/6aZUKj9Vq9at9Uy0GuIhfa.mpga"
-      }
-     ]
-    }
-   ],
-   "discussion": [
-    "What are your thoughts on Japan's Kanji of the Year for 2026?",
-    "If you were to choose one word to describe 2026, what would it be?",
-    "Was 2026 a particularly eventful year for you?",
-    "Do you think 2027 will be a more peaceful year?",
-    "Are you generally optimistic about the year ahead?"
-   ],
-   "furtherDiscussion": [
-    "Has this year gone by particularly quickly for you?",
-    "Did you get around to doing everything you'd hoped to do this year?",
-    "Is there anything you wish you'd done differently this year?",
-    "Do you have any goals or plans for next year?",
-    "If you could go back and relive one year of your life, what would it be?"
-   ],
-   "questions": [
-    {
-     "text": "What are your thoughts on Japan's Kanji of the Year for 2026?",
-     "section": "Discussion"
-    },
-    {
-     "text": "If you were to choose one word to describe 2026, what would it be?",
-     "section": "Discussion"
-    },
-    {
-     "text": "If you could go back and relive one year of your life, what would it be?",
-     "section": "Further Discussion"
-    }
-   ]
-  },
-  {
-   "id": "2306873e-f59b-11f1-87be-437ef0a6f5b1",
-   "title": "More Walks Better for Blood Sugar than Long Walks",
-   "intro": "This lesson explains how frequent short walks improve blood sugar control more than a single long walk, especially for overweight or inactive adults.",
-   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/4UlQYWsYSrhYT3v1ynGuzJ.jpeg",
-   "contentLevel": 8,
-   "level": "advanced",
-   "publishedAt": "2026-12-18T16:02:02Z",
-   "url": "https://engoo.com/app/daily-news/article/more-walks-better-for-blood-sugar-than-long-walks/IwaHPvWbEfGHvkN-8Kb1sQ",
-   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3JoZvtJlCnrJ6l2ZO51p24.mpga",
-   "paragraphs": [
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Our bodies get energy from sugar in the form of glucose, which is sent where it's needed through our bloodstream.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/39cdj3KNMoojOL3A8cABwT.mpga"
-      },
-      {
-       "text": "Exercise makes this system work better — and a recent study has found that exercising frequently may do more for our blood sugar than a single long session of exercise.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4ehNfs1nu8NubR6Hw7Xuxg.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Blood sugar levels need to be balanced.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0RxEKimOnoO9fZwqcXyini.mpga"
-      },
-      {
-       "text": "Too little, and we may feel tired and weak — while consistently having too much has been linked with heart disease and nerve damage.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3qGLRsKsMP6ZyLk3QArP1V.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "People who are overweight or obese may have more trouble regulating their blood sugar, because having too much body fat is linked with insulin resistance.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0F3XtQpR1AAfB3GGXIZ1Uw.mpga"
-      },
-      {
-       "text": "This occurs when someone's system does not properly respond to insulin, the hormone that regulates blood sugar.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0YTF74bsovm7HJJwIopDGJ.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Insulin resistance is also linked with too little exercise.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7511XFXVsjh7FTpJhzNi37.mpga"
-      },
-      {
-       "text": "And exercise can also help reduce blood sugar by using up glucose in our muscles.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4RHvB5ZdToZKNAMVgZ82g2.mpga"
-      },
-      {
-       "text": "Even just walking helps, and a study has found that many small walks are more useful than one long one.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0GHRiTPACddONjmpQrKNRz.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The study, published in _Obesity_, included 30 overweight or obese adults who had sedentary lifestyles in which they spent six or more hours sitting each day.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/32CyDYjwMpQTgOJMeJlT1Z.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "For five days a week over six weeks, they all spent 45 minutes walking briskly.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5Vj3HxpstqBVj9ciahhlI3.mpga"
-      },
-      {
-       "text": "Half of the group did this in one long session, while the other half broke the 45 minutes up into multiple short walks.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6L6rTwqn7qiHPlTmKDsQr9.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The participants' activity levels were monitored by smartwatches, while their blood sugar was tracked through another sensor that they wore on their arms.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6fBnv8pJ3bxc3Mki6Hy1oJ.mpga"
-      },
-      {
-       "text": "Blood tests checked their insulin sensitivity before and after the research period.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3TcOPogCnRVXoy99prNyUP.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "It was found that the group that took multiple short walks during the day experienced greater improvements in glucose regulation than the participants who took one long walk every day.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3lq19ml5LXfS8fqC4bzET6.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Taking a few short walks during the day was also linked with people getting more time within a healthy blood sugar range, and their levels being less likely to significantly rise and fall during the day.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/23cB6ZmqgkzlzQcqFkda8J.mpga"
-      }
-     ]
-    }
-   ],
-   "vocab": [
-    {
-     "word": "bloodstream",
-     "pos": "Noun",
-     "pron": "ˈblʌdstriːm",
-     "definition": "the blood flowing around the body of a person or animal",
-     "ko": "",
-     "audio": "https://assets.app.engoo.com/sounds/7R6syRi9UIttskb0Tnoygg.mpga",
-     "examples": [
-      {
-       "text": "This medication is designed for quick absorption into the bloodstream.",
-       "audio": "https://assets.app.engoo.com/sounds/60jj3Lh7RF3cf1YN4GjH9B.mpga"
-      }
-     ]
-    },
-    {
-     "word": "obese",
-     "pos": "Adjective",
-     "pron": "oʊˈbiːs",
-     "definition": "very overweight",
-     "ko": "비만인, 과체중인",
-     "audio": "https://assets.app.engoo.com/sounds/rO6GttjaFDMcDt9yAC3F414hnl5jSO61JAek733Z0Hn.mpga",
-     "examples": [
-      {
-       "text": "According to the World Health Organization, a person with a BMI of over 30 is considered obese. ",
-       "audio": "https://assets.app.engoo.com/sounds/5CJeCBBZrdDDJlPdLXSYRV.mpga"
-      }
-     ]
-    },
-    {
-     "word": "resistance",
-     "pos": "Noun",
-     "pron": "rɪˈzɪstəns",
-     "definition": "the ability to not be affected by something, especially in a negative way",
-     "ko": "저항력, 저항",
-     "audio": "https://assets.app.engoo.com/sounds/ycQxvVJnsQBWXg2jXzv5VTDxZPIqJj7nqv8XyOMRiLn.mpga",
-     "examples": [
-      {
-       "text": "Vaccines work by giving you resistance to specific bacteria and viruses.",
-       "audio": "https://assets.app.engoo.com/sounds/4Ux42P4ABf93cvfLPMrJuk.mpga"
-      }
-     ]
-    },
-    {
-     "word": "sedentary",
-     "pos": "Adjective",
-     "pron": "ˈsednteri",
-     "definition": "involving or spending a lot of time sitting",
-     "ko": "앉아 있는, 앉아서 지내는",
-     "audio": "https://assets.app.engoo.com/sounds/5B24ifdED6Sya1fCADBfAl.mpga",
-     "examples": [
-      {
-       "text": "Research suggests that a sedentary lifestyle causes the body to age faster.",
-       "audio": "https://assets.app.engoo.com/sounds/0ZEbs3032eUCZBVhpXeO23.mpga"
-      }
-     ]
-    },
-    {
-     "word": "briskly",
-     "pos": "Adverb",
-     "pron": "ˈbrɪskli",
-     "definition": "in a quick or energetic way",
-     "ko": "",
-     "audio": "https://assets.app.engoo.com/sounds/1Vqrn60iHK1zMY7gYIpJzU.mpga",
-     "examples": [
-      {
-       "text": "He briskly packed his bag and headed out the door.",
-       "audio": "https://assets.app.engoo.com/sounds/6Uwn8IevpI66dFnGi9Nc0x.mpga"
-      }
-     ]
-    },
-    {
-     "word": "sensor",
-     "pos": "Noun",
-     "pron": "ˈsɛnsər",
-     "definition": "a device that measures or reacts to heat, movement, light, etc.",
-     "ko": "센서, 감지기",
-     "audio": "https://assets.app.engoo.com/sounds/ibsu1tGjv9GBspBWzT742sSShLOpY03WfunUQBdnyXa.mpga",
-     "examples": [
-      {
-       "text": "Fitbit devices include a sensor that tracks your heart rate 24/7.",
-       "audio": "https://assets.app.engoo.com/sounds/2IWWL8IB38RUBXyYIImHQ5.mpga"
-      }
-     ]
-    }
-   ],
-   "discussion": [
-    "What are your thoughts on the study's findings?",
-    "How much of your day is spent sitting?",
-    "Do you try to get up and move around a lot during the day?",
-    "How often do you go for walks? Do you go for short or long walks?",
-    "How long are your exercise sessions typically?"
-   ],
-   "furtherDiscussion": [
-    "Do you use any fitness trackers?",
-    "What time of day do you usually exercise?",
-    "Do you ever find it hard to fit exercise into your schedule?",
-    "Do you do anything to make your exercise sessions more enjoyable?",
-    "Do you set exercise or fitness goals for yourself?"
-   ],
-   "questions": [
-    {
-     "text": "What are your thoughts on the study's findings?",
-     "section": "Discussion"
-    },
-    {
-     "text": "How often do you go for walks? Do you go for short or long walks?",
-     "section": "Discussion"
-    },
-    {
-     "text": "What time of day do you usually exercise?",
-     "section": "Further Discussion"
-    }
-   ]
-  },
-  {
    "id": "d353d1de-f55d-11f1-ae5f-83dd7aafae88",
    "title": "Hotel Room Rates in Japan Hit Record High",
    "intro": "Explore why hotel room rates in Japan have reached record highs, driven by international tourism trends and changing visitor behaviors.",
@@ -4092,217 +5085,6 @@
     },
     {
      "text": "What lesser-known parts of your country would you recommend visiting?",
-     "section": "Further Discussion"
-    }
-   ]
-  },
-  {
-   "id": "6324c652-f58f-11f1-a3cc-f719e3199506",
-   "title": "'Guilty Pleasure Food' Is Japan's Dish of the Year",
-   "intro": "Explore why \"guilty pleasure foods\" were chosen as Japan's Dish of the Year, their social significance, and trends in healthy eating.",
-   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/3zCkc4fjucldjzSQKmEueM.jpeg",
-   "contentLevel": 7,
-   "level": "advanced",
-   "publishedAt": "2026-12-17T17:19:30Z",
-   "url": "https://engoo.com/app/daily-news/article/guilty-pleasure-food-is-japans-dish-of-the-year/YyTGUvWPEfGjzPcZ4xmVBg",
-   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4fjuVhmoqLFsu8ZE9rHZxB.mpga",
-   "paragraphs": [
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "\"Guilty pleasure food\" has been named Japan's Dish of the Year for 2026 by food information website Gurunavi.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1Rp3D2RQXJrH0fw3iY6QDs.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Every year, Gurunavi chooses a dish or a type of food that best reflects the social trends and eating habits of Japan, and names it the \"Dish of the Year.\"",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/23Q9y7GCCcpJhkG90RLWkz.mpga"
-      },
-      {
-       "text": "This year's choice of \"guilty pleasure food\" reflects the popularity of high-calorie dishes that have both a rich flavor and a lot of volume.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6JuYyLpmQRHGuScXYyREHl.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Examples of guilty pleasure dishes shown by Gurunavi include a salty bowl of ramen topped with big, fatty cuts of pork, and a soup pasta covered in melted cheese and bacon.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/24gborpd6dXoaigVQCDjbD.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Gurunavi said people are having these dishes to reward themselves for normally being careful to eat healthily — and also as a treat when they have to be so careful about money as the cost of living continues to rise.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2V8X7P8667gVP8BS9ZhOhL.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Gurunavi said these dishes are especially popular when people eat out, because their rich flavor and volume are difficult to recreate at home.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7O6HhOlrtaMC54baXWXtvL.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Gurunavi first chose four nominees for the Dish of the Year based on searches on its website and surveys of the website's users.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5eUvlaul5PJ1PODUF4p9lq.mpga"
-      },
-      {
-       "text": "The other nominees were broccoli, premium-brand tea and \"neo malatang\" — which is a kind of spicy Chinese soup.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0t0U4aWMtlN7anxmC1vIK1.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Broccoli received a special award, because it was added to the government's list of essential vegetables this year.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2WE1ZhcAOUu2au8tP2lnMY.mpga"
-      },
-      {
-       "text": "Gurunavi said the vegetable is becoming more popular because it's both healthy and easy to prepare.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4mDqa39Jkjkt6bYJAB1skX.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "With both guilty pleasure dishes and broccoli trending in 2026, it seems that, although Japanese people want to look after their health, they also want to spoil themselves sometimes!",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1JRzAOrVzEfgaAcKVpag8e.mpga"
-      }
-     ]
-    }
-   ],
-   "vocab": [
-    {
-     "word": "guilty pleasure",
-     "pos": "Noun",
-     "pron": "ˈɡɪlti ˈpleʒər",
-     "definition": "something that one enjoys while feeling that it is not high quality, widely regarded, etc.",
-     "ko": "",
-     "audio": "https://assets.app.engoo.com/sounds/14tFVmaMrPBaKngLJyYTqN.mpga",
-     "examples": [
-      {
-       "text": "Nineties rom-coms are one of my guilty pleasures.",
-       "audio": "https://assets.app.engoo.com/sounds/14sZjHVqGRzjjMQnJJeueq.mpga"
-      }
-     ]
-    },
-    {
-     "word": "reflect",
-     "pos": "Verb",
-     "pron": "rɪˈflekt",
-     "definition": "to show or express something",
-     "ko": "반영하다, 나타내다",
-     "audio": "https://assets.app.engoo.com/sounds/0aJttCKhceB6QskyFtkjfD.mpga",
-     "examples": [
-      {
-       "text": "His love of nature is reflected in his paintings.",
-       "audio": "https://assets.app.engoo.com/sounds/2Nqc4VIyzNXQQN1SkC6pLJ.mpga"
-      }
-     ]
-    },
-    {
-     "word": "treat",
-     "pos": "Noun",
-     "pron": "triːt",
-     "definition": "an item of sweet or special food",
-     "ko": "특별한 것, 대접, 한턱, 간식",
-     "audio": "https://assets.app.engoo.com/sounds/1JJcizMiqbneQjvLUqmHc6QAuKHSrtBJLyRhU3jcmx1.mpga",
-     "examples": [
-      {
-       "text": "My mom is making my favorite treat today: chocolate chip cookies!",
-       "audio": "https://assets.app.engoo.com/sounds/3bYjDbQgeteZAf37DTUXCK.mpga"
-      }
-     ]
-    },
-    {
-     "word": "recreate",
-     "pos": "Verb",
-     "pron": "ˌriːkriˈeɪt",
-     "definition": "to make something exist or happen again",
-     "ko": "되살리다, 재현하다",
-     "audio": "https://assets.app.engoo.com/sounds/4dC8qH6aOAptYVbYt0u4kh.mpga",
-     "examples": [
-      {
-       "text": "The restaurant recreates the look and feel of a 1950s American diner.",
-       "audio": "https://assets.app.engoo.com/sounds/6YOZSZOZF9RC2oVlUtc5YZ.mpga"
-      }
-     ]
-    },
-    {
-     "word": "premium",
-     "pos": "Adjective",
-     "pron": "ˈpriːmiəm",
-     "definition": "of a higher quality and price",
-     "ko": "아주 높은, 고급의",
-     "audio": "https://assets.app.engoo.com/sounds/7F0pI390SXDUIrQgx50SkN.mpga",
-     "examples": [
-      {
-       "text": "With a premium account, you'll get unlimited access to all of our services.",
-       "audio": "https://assets.app.engoo.com/sounds/4TcRht6nWH6uQWn64qR515.mpga"
-      }
-     ]
-    },
-    {
-     "word": "nominee",
-     "pos": "Noun",
-     "pron": "ˌnɑːməˈniː",
-     "definition": "someone or something that has been suggested for an award, job, etc.",
-     "ko": "후보, 후보자",
-     "audio": "https://assets.app.engoo.com/sounds/q4S6x6ZSsrbP8u9nK21dLWzCPYh3EqrTD4agEJkahvK.mpga",
-     "examples": [
-      {
-       "text": "Brendan Fraser won the Oscar for Best Actor in 2023, beating nominees like Colin Farrell and Paul Mescal.",
-       "audio": "https://assets.app.engoo.com/sounds/4BUiiTvaRi16IWMvRp9AlD.mpga"
-      }
-     ]
-    }
-   ],
-   "discussion": [
-    "What are your thoughts on Gurunavi's 2026 Dish of the Year?",
-    "What are some of your favorite guilty pleasure foods?",
-    "Do you find it surprising that broccoli is becoming more popular in Japan?",
-    "What are some classic comfort foods from your country?",
-    "Are there any traditional meals from your country that are very difficult to make at home?"
-   ],
-   "furtherDiscussion": [
-    "What traditional foods from your country are the easiest to make?",
-    "What are your favorite quick and cheap foods to make at home?",
-    "Are there any cheap but amazing food options in your area?",
-    "What's your go-to meal at your favorite restaurant?",
-    "What restaurants do you go to when you want to spoil yourself?"
-   ],
-   "questions": [
-    {
-     "text": "What are your thoughts on Gurunavi's 2026 Dish of the Year?",
-     "section": "Discussion"
-    },
-    {
-     "text": "What are some classic comfort foods from your country?",
-     "section": "Discussion"
-    },
-    {
-     "text": "What traditional foods from your country are the easiest to make?",
      "section": "Further Discussion"
     }
    ]
@@ -4531,752 +5313,6 @@
     },
     {
      "text": "_It is easier to prevent bad habits than to break them._ — Benjamin Franklin. What do you make of this quote?",
-     "section": "Further Discussion"
-    }
-   ]
-  },
-  {
-   "id": "13da7a2c-f7cb-11f1-ba6c-a395fbb90c34",
-   "title": "Lightning Could Strike Twice as Often as World Warms",
-   "intro": "Explore how global warming could dramatically increase the frequency of lightning, its causes, impacts, and related climate research.",
-   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/2c56eyGmK3kPRxeC8bEdWJ.jpeg",
-   "contentLevel": 8,
-   "level": "advanced",
-   "publishedAt": "2026-12-17T17:17:51Z",
-   "url": "https://engoo.com/app/daily-news/article/lightning-could-strike-twice-as-often-as-world-warms/E9p6LPfLEfG6bKOV-7kMNA",
-   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/613sRM0PMRDujTNRlE9JVB.mpga",
-   "paragraphs": [
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Last November in Turkey, the United Nations climate summit acknowledged that the world is now unlikely to achieve the goal of limiting global warming to 1.5 degrees Celsius, an objective set in the 2015 Paris Agreement.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0ZGk0zWVC4dpzyUjpbqfyA.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Rising global temperatures mean more volatile weather, including an increased risk of storms and floods, as well as increased fires and droughts.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3LyHaJWXhFENvyCoJXYqsb.mpga"
-      },
-      {
-       "text": "Research in the journal _Earth's Future_ suggests that lightning strikes could more than double too.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5rGsaAPclaLsiJZYdshrfv.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Researchers used machine learning to look at historical weather data, including temperature, rainfall and humidity, to predict lightning frequency.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4LBjlYNMd2MQbgptweBkhu.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The researchers specifically looked at \"cloud-to-ground\" lightning — the dangerous bolts of electricity that strike the ground or buildings, potentially causing wildfires and damaging infrastructure.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1bOddotjW9UUKldEkks8i3.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "This kind of lightning kills several thousand people each year, as well as destroying hundreds of millions of trees.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4g3OZp5c54uBAc6PLjjCHn.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The study found that global cloud-to-ground lightning increased by 11% during the 20th century.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7QfpUBgzKecSIHgMJOBOAZ.mpga"
-      },
-      {
-       "text": "The machine learning model also predicted that with continued climate change and high greenhouse gas emissions, these lightning strikes could increase by between 76% and {{prn:140% | one hundred and forty percent}} by the end of this century.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6X4q7tvEx4mLZaai50uJQi.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Lightning is the result of a specific mix of warm and cold temperatures coming together.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0MSlXz5FaD0L29cwsgPfvC.mpga"
-      },
-      {
-       "text": "When air near the surface of the Earth warms up, it rises and disturbs the cold atmosphere above.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7PRMXBZprKEbOWYt0KUccj.mpga"
-      },
-      {
-       "text": "When this happens, tiny ice crystals start to collide with each other, exchanging small electrical charges.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/31pAnvVe6Vy0fHKHHOmC2N.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "These positively charged, tiny ice crystals rise, while heavier, negatively charged ice crystals stay below, creating an electric field.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4xmDItDZmk1Rc3SbPRGgVs.mpga"
-      },
-      {
-       "text": "As soon as that field gets big enough, it becomes lightning.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1gddFJ5q5SQuj8OjfY2wmE.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Rising global temperatures could cause more air to rise and start pushing ice crystals around — and we already know lightning is more common at the hottest time of day in warm climates.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0Ix6Qdgp5pK4drFDV1rfs8.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "However, the researchers also acknowledge that a warmer climate could mean fewer ice crystals in the atmosphere, which would make it harder for lightning to form.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1r4kWv8uxxFvMzo7velRBA.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Still, despite this uncertainty, their results suggest a greater need to plan for the risks of increased lightning.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1qHlD92lzs2PbNFgG6Gn5G.mpga"
-      }
-     ]
-    }
-   ],
-   "vocab": [
-    {
-     "word": "volatile",
-     "pos": "Adjective",
-     "pron": "ˈvɑːlətɪl",
-     "definition": "likely to change quickly and unexpectedly, especially in a negative way",
-     "ko": "",
-     "audio": "https://assets.app.engoo.com/sounds/rCtEsixN4LwbGxNImMsz1CP9NWz36MQuvHFpPjMSg3Q.mpga",
-     "examples": [
-      {
-       "text": "The dollar-euro exchange rate has been very volatile in recent months.",
-       "audio": "https://assets.app.engoo.com/sounds/2K6NNDMXkSMTdbENhykVIn.mpga"
-      }
-     ]
-    },
-    {
-     "word": "drought",
-     "pos": "Noun",
-     "pron": "draʊt",
-     "definition": "a period of time with no or very little rain",
-     "ko": "가뭄",
-     "audio": "https://assets.app.engoo.com/sounds/AhIzo5xXAkXOiNnodKjz2FUT7IwjaAE6VUiL40FgZsZ.mpga",
-     "examples": [
-      {
-       "text": "India has a huge stockpile of wheat that it stores in case there is a flood or a drought.",
-       "audio": "https://assets.app.engoo.com/sounds/3i8GKL9Jh8c6CxIajWkt4W.mpga"
-      }
-     ]
-    },
-    {
-     "word": "bolt",
-     "pos": "Noun",
-     "pron": "bəʊlt",
-     "definition": "a jagged line of lightning",
-     "ko": "번개, 벼락",
-     "audio": "https://assets.app.engoo.com/sounds/5FJttCsxhOUtrooXeVAEpF.mpga",
-     "examples": [
-      {
-       "text": "In 1955, a lightning bolt struck the clock tower.",
-       "audio": "https://assets.app.engoo.com/sounds/5XApp5S7vYYJalPJq7Hdbp.mpga"
-      }
-     ]
-    },
-    {
-     "word": "wildfire",
-     "pos": "Noun",
-     "pron": "ˈwaɪldˌfaɪər",
-     "definition": "a large fire that spreads uncontrollably",
-     "ko": "들불",
-     "audio": "https://assets.app.engoo.com/sounds/5V6HmILTky77QBKqLkXyII.mpga",
-     "examples": [
-      {
-       "text": "The haze from nearby wildfires covered the city for days.",
-       "audio": "https://assets.app.engoo.com/sounds/3wt94HlsUf2Sq7R6Oig5aP.mpga"
-      }
-     ]
-    },
-    {
-     "word": "crystal",
-     "pos": "Noun",
-     "pron": "ˈkrɪstl",
-     "definition": "a small piece of a substance with many even sides and faces",
-     "ko": "",
-     "audio": "https://assets.app.engoo.com/sounds/1kiyP6R1B4eEklbNiMQej1.mpga",
-     "examples": [
-      {
-       "text": "Each snowflake is unique and has its own distinct pattern of ice crystals.",
-       "audio": "https://assets.app.engoo.com/sounds/1Nz0RPrKVLBMLUHGtWLFVA.mpga"
-      }
-     ]
-    },
-    {
-     "word": "collide",
-     "pos": "Verb",
-     "pron": "kəˈlaɪd",
-     "definition": "to hit someone or something while moving",
-     "ko": "부딪치다, 충돌하다",
-     "audio": "https://assets.app.engoo.com/sounds/7gh9QxI5kcWfUPWydppPO1.mpga",
-     "examples": [
-      {
-       "text": "The drivers collided on the first lap, but neither were seriously injured.",
-       "audio": "https://assets.app.engoo.com/sounds/481wL4yChmh2xa70TIQ0kr.mpga"
-      }
-     ]
-    }
-   ],
-   "discussion": [
-    "What are your thoughts on the study's findings?",
-    "Are lightning storms common where you live? Is cloud-to-ground lightning common?",
-    "Has your country seen many extreme weather events this year?",
-    "Does your town or city have volatile weather? Is it getting more volatile?",
-    "Are major storms, floods, wildfires or droughts common where you live?"
-   ],
-   "furtherDiscussion": [
-    "Are you surprised that the UN believes the world is unlikely to keep warming under 1.5 degrees Celsius?",
-    "What parts of your country are already seeing the impacts of climate change?",
-    "What parts of your country will be worst affected by climate change?",
-    "Are you disappointed by your country's climate efforts?",
-    "Why do you think the world has been so slow to act on climate change?"
-   ],
-   "questions": [
-    {
-     "text": "What are your thoughts on the study's findings?",
-     "section": "Discussion"
-    },
-    {
-     "text": "Are lightning storms common where you live? Is cloud-to-ground lightning common?",
-     "section": "Discussion"
-    },
-    {
-     "text": "Why do you think the world has been so slow to act on climate change?",
-     "section": "Further Discussion"
-    }
-   ]
-  },
-  {
-   "id": "358948fe-f255-11f1-8679-675ac13d6c39",
-   "title": "Netflix Plans to Invest More in Japanese Content",
-   "intro": "Explore how Netflix is increasing investment in Japanese content, supporting creators, and expanding Japanese shows' global popularity.",
-   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/6XZLfeQk6DfkJUXmEw1AmV.jpeg",
-   "contentLevel": 6,
-   "level": "intermediate",
-   "publishedAt": "2026-12-16T15:47:52Z",
-   "url": "https://engoo.com/app/daily-news/article/netflix-plans-to-invest-more-in-japanese-content/NYlI_vJVEfGGeWdawT1sOQ",
-   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1ngsGn0Ry1BZZkhVmgIIiY.mpga",
-   "paragraphs": [
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Japanese anime has become a big hit with Netflix viewers around the world.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6CjgH2bDu33yfA0xnMxcUb.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "In fact, Netflix says almost half of its members watched anime over the last year, and \"anime\" was among its five most-searched words.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7PPzfo88q5XyVfTDerF9k0.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "And on December 1, Netflix launched its \"Home of Anime\" section around the world, making it easier for viewers to find new shows and movies.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5aTQDnnJzz32HebMsjDGeb.mpga"
-      },
-      {
-       "text": "The company also has a new monthly global top 10 list just for anime.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6pLUbQaOXEI07vz8gzGJt7.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "But it's not just anime that's popular.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/05unTTWuyCdhPwsi4j9DJo.mpga"
-      },
-      {
-       "text": "Japanese is the second-most-watched non-English language on Netflix, after Korean.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2ndS9NLlsWLEjGF6TQy52p.mpga"
-      },
-      {
-       "text": "In {{prn:2025 | twenty twenty-five}}, viewers spent 12 billion hours watching Japanese-language TV and movies — 36% more than in 2023.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2jLywg0UxaudQq64KDmEYw.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "And Netflix wants to build on that success.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7WbuVwxT6txyzkdALjhNNI.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "On November 27, the company announced a project called \"With Japan.\"",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2Tk01s2UnGIx34KLhf0H3k.mpga"
-      },
-      {
-       "text": "It's part of Netflix's efforts to help the Japanese government increase overseas sales of Japanese entertainment to 20 trillion yen — over {{prn:$120 billion | one hundred and twenty billion dollars}} — by 2033.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7jIGt9pJFa1XZGUspURCI7.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Netflix has already more than doubled its spending on Japanese shows and movies over the past four years.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6jhljtHtqUCLEnbQYffksp.mpga"
-      },
-      {
-       "text": "And as part of \"With Japan,\" it plans to invest even more, and help Japanese creators bring their stories to viewers around the world.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7IPRcsvKLsdP8ICyIVQITV.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "But Japan needs more people with the skills to make these shows and movies.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3YGOiyzK710NcTGmNZDdxA.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "In November, Netflix held its first training program for the next generation of anime producers.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1L6oi2bOrTSFnDAR5qPCIL.mpga"
-      },
-      {
-       "text": "And it also plans to work with more film schools across Japan.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2VS08WnPuTnh8E53wX8Dt5.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The international market is already extremely important to Japan's anime industry.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3IZv3FKYMujqfqlHMmxV90.mpga"
-      },
-      {
-       "text": "In 2025, around 60% of the money it made came from outside Japan.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/47auITU4yhwvye6sUJw8RO.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "And Netflix hopes to help even more people around the world enjoy Japanese stories in the coming years.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5BCwvDjwYylUdbVqbnBcDY.mpga"
-      }
-     ]
-    }
-   ],
-   "vocab": [
-    {
-     "word": "section",
-     "pos": "Noun",
-     "pron": "ˈsɛkʃən",
-     "definition": "a part or area of something",
-     "ko": "부분, 부문, 구역",
-     "audio": "https://assets.app.engoo.com/sounds/5eVFuKH9Bcjqe13LQIOJKukiHKbTDIeJVaNLF7yBUU2.mpga",
-     "examples": [
-      {
-       "text": "If there are any copies left, they will be in the fiction section.",
-       "audio": "https://assets.app.engoo.com/sounds/0VXBchNzNE6drHswGh5nW6.mpga"
-      }
-     ]
-    },
-    {
-     "word": "success",
-     "pos": "Noun",
-     "pron": "səkˈsɛs",
-     "definition": "the achievement of a goal, purpose, wealth, etc.; a person or thing that achieves a goal, wealth, etc.",
-     "ko": "성공",
-     "audio": "https://assets.app.engoo.com/sounds/63rTQ4ZfBLodNi8WspfpaT4RNJZHpbWaROf8vL6Phpe.mpga",
-     "examples": [
-      {
-       "text": "Our coach always says that teamwork is key to success.",
-       "audio": "https://assets.app.engoo.com/sounds/70ZZFzGRc4iaLqtSkyJTQw.mpga"
-      },
-      {
-       "text": "His latest book was a huge success.",
-       "audio": "https://assets.app.engoo.com/sounds/6FM67Dqy324JuwgCe7XZtb.mpga"
-      }
-     ]
-    },
-    {
-     "word": "effort",
-     "pos": "Noun",
-     "pron": "ˈɛfərt",
-     "definition": "an attempt to do something, particularly something difficult",
-     "ko": "노력",
-     "audio": "https://assets.app.engoo.com/sounds/67m18kVDBw3uBszXFNSnPF.mpga",
-     "examples": [
-      {
-       "text": "In an effort to protect the environment, Britain will ban new petrol and diesel-powered cars from 2040.",
-       "audio": "https://assets.app.engoo.com/sounds/6ckZsQj4owk6nLCxPoOyqu.mpga"
-      }
-     ]
-    },
-    {
-     "word": "invest",
-     "pos": "Verb",
-     "pron": "ɪnˈvɛst",
-     "definition": "to put money into something with the goal of making more money",
-     "ko": "투자하다",
-     "audio": "https://assets.app.engoo.com/sounds/hkeAfDZNz9MirfN3ojLFA5iJQweaRLX5nn4FiLFWI1v.mpga",
-     "examples": [
-      {
-       "text": "Investing in a flying car company seems risky to me.",
-       "audio": "https://assets.app.engoo.com/sounds/0VkqPxmtBAcGZXymbjXBEc.mpga"
-      }
-     ]
-    },
-    {
-     "word": "creator",
-     "pos": "Noun",
-     "pron": "kriˈeɪtər",
-     "definition": "a person or thing that makes something",
-     "ko": "창조자, 창작자, 창시자, 크리에이터",
-     "audio": "https://assets.app.engoo.com/sounds/7cbqJFViHRYharkYhS7zjb.mpga",
-     "examples": [
-      {
-       "text": "The show's creator has announced he's retiring after the next season. ",
-       "audio": "https://assets.app.engoo.com/sounds/1vZeNmk7z9uAotmEPVFpJC.mpga"
-      }
-     ]
-    },
-    {
-     "word": "generation",
-     "pos": "Noun",
-     "pron": "ˌdʒenəˈreɪʃn",
-     "definition": "a group of people of a similar age who are involved in a particular activity",
-     "ko": "세대",
-     "audio": "https://assets.app.engoo.com/sounds/4KhIbj9Kerz85csGhvM50k.mpga",
-     "examples": [
-      {
-       "text": "I think Jimi Hendrix was the greatest guitar player of his generation.",
-       "audio": "https://assets.app.engoo.com/sounds/3B8hRggpXd9Mb34rnhTvlN.mpga"
-      }
-     ]
-    }
-   ],
-   "discussion": [
-    "What are your thoughts on Netflix's investment in Japanese content?",
-    "Were you aware of the global popularity of Japanese-language TV and movies?",
-    "Are you a big fan of Japanese anime?",
-    "What movies or shows from your country have you enjoyed recently?",
-    "Do you think you'd enjoy working in the film or TV industry?"
-   ],
-   "furtherDiscussion": [
-    "What streaming platforms do you use?",
-    "Do you ever watch traditional TV?",
-    "Do you mostly watch shows from your country or from overseas?",
-    "Do you ever find it hard to decide what to watch?",
-    "Are there any upcoming movies or shows that you're excited for?"
-   ],
-   "questions": [
-    {
-     "text": "What are your thoughts on Netflix's investment in Japanese content?",
-     "section": "Discussion"
-    },
-    {
-     "text": "What movies or shows from your country have you enjoyed recently?",
-     "section": "Discussion"
-    },
-    {
-     "text": "What streaming platforms do you use?",
-     "section": "Further Discussion"
-    }
-   ]
-  },
-  {
-   "id": "bfb886d8-ed9c-11f1-b228-ab3bed28844e",
-   "title": "Humans May Have Collected Souvenirs 500,000 Years Ago",
-   "intro": "Explore research suggesting early humans collected souvenirs, helping develop memory, identity, and ways to share experiences over 500,000 years ago.",
-   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/5knxLhqJZy0VQttGjrLRh2.jpeg",
-   "contentLevel": 6,
-   "level": "intermediate",
-   "publishedAt": "2026-12-16T15:47:52Z",
-   "url": "https://engoo.com/app/daily-news/article/humans-may-have-collected-souvenirs-500-000-years-ago/v7iG2O2cEfGyKKs77SiETg",
-   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0UuJw517l5Jnb83BOY1ZVv.mpga",
-   "paragraphs": [
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Many of us like to keep souvenirs that make us think of special places we've visited.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6e1cZaaWh4deyWq0FznyRR.mpga"
-      },
-      {
-       "text": "These might be things we buy in a store, or something like a pretty shell we find on the beach.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1MNxRngITbdJzONnLnbg9I.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "And this practice may be a lot older than we think!",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/15vTwbNmgnD47GxIuQ947v.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "According to a new study, humans who lived as early as 500,000 years ago may have kept small items they found as souvenirs.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1LkPXk6TGstOnYgJtidZK2.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The researchers from Tel Aviv University in Israel also believe this practice may have helped with the development of human memory and identity.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1llDpiCVO96vKbZ9zcX7UY.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The team looked at several sites in Israel that date back hundreds of thousands of years.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4uMvGDzRYn1d5id1gOveYF.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "At a place called Qesem Cave, for example, they found small, colorful stones that had been brought from other places.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2d7zVCKk1wvhBWHRxxfZk7.mpga"
-      },
-      {
-       "text": "These stones seemed to have no practical use.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3voTIvR74S1mIL3b1ZjSBp.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "In another area, researchers found tools that had fossils or interesting marks on them — and these seemed to have been deliberately left visible.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1EpjCnvlbhv4OgZ10Wt3eM.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The researchers believe these items may have helped early humans remember places they visited — such as good places to hunt — or important experiences they had there.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7mTVyIWsYJPC4nzMjsU7AQ.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "They may also have helped people share memories with others.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/6Tbtjtfda3wlTDnVZd7Caf.mpga"
-      },
-      {
-       "text": "For example, showing someone a special stone could have helped them tell a story about where they found it.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/54b5MSOGtXVVUe6WfYwpfm.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Over time, the researchers suggest, this practice may have helped humans develop a stronger ability to remember experiences and understand their own identities.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/1HSd9H1iVJJQKSGx4xFICo.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The researchers said they can't be sure that all these items were kept as souvenirs.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4rR6V2FZyQpzLQNWoLVA11.mpga"
-      },
-      {
-       "text": "But they do suggest that we have a very, very long history of keeping things that feel important to our memories.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2buh5Fd1fnPpXWKpztj1Ry.mpga"
-      }
-     ]
-    }
-   ],
-   "vocab": [
-    {
-     "word": "souvenir",
-     "pos": "Noun",
-     "pron": "ˌsuːvə ˈniːr",
-     "definition": "something bought or taken as a reminder about a particular place, event, etc.",
-     "ko": "기념품",
-     "audio": "https://assets.app.engoo.com/sounds/wJJC7X5nNwh5ZcD37r0geC02iylCEapqlonjdCRKOVK.mpga",
-     "examples": [
-      {
-       "text": "I collect badges as souvenirs of all the places I visit.",
-       "audio": "https://assets.app.engoo.com/sounds/3i38yjPQIgBsqGbl5OME23.mpga"
-      }
-     ]
-    },
-    {
-     "word": "development",
-     "pos": "Noun",
-     "pron": "dɪˈvɛləpmənt",
-     "definition": "the process of growing, improving, etc., or being grown, improved, etc.",
-     "ko": "발달, 개발, 발전, 성장",
-     "audio": "https://assets.app.engoo.com/sounds/v3VJblDlrXoNinySHTJVqxjqKoYS4Z8Dg8x5njEjHKu.mpga",
-     "examples": [
-      {
-       "text": "Reading to young children is important for their linguistic development.",
-       "audio": "https://assets.app.engoo.com/sounds/3rmgGCv3f4srPn5E4XjotH.mpga"
-      }
-     ]
-    },
-    {
-     "word": "identity",
-     "pos": "Noun",
-     "pron": "aɪˈdɛntɪtiː",
-     "definition": "the important parts of a person or thing that make them who they are",
-     "ko": "정체성, 독자성",
-     "audio": "https://assets.app.engoo.com/sounds/R0s8boWjbvUevhcfDaBsqPPDzReTDb1RevdlQD8XqB9.mpga",
-     "examples": [
-      {
-       "text": "While the two cultures are similar, they each have their own unique identity.",
-       "audio": "https://assets.app.engoo.com/sounds/0FePpDyYW0jCKuyVIShhgl.mpga"
-      }
-     ]
-    },
-    {
-     "word": "practical",
-     "pos": "Adjective",
-     "pron": "ˈpræktɪkl",
-     "definition": "useful or suitable for a particular purpose",
-     "ko": "실용적인",
-     "audio": "https://assets.app.engoo.com/sounds/04ogh8CVxoCPVxvjLtFkVE.mpga",
-     "examples": [
-      {
-       "text": "This bag is stylish but also very practical for everyday use.",
-       "audio": "https://assets.app.engoo.com/sounds/1KVtYJkTHe5Gj6ja309YaM.mpga"
-      }
-     ]
-    },
-    {
-     "word": "fossil",
-     "pos": "Noun",
-     "pron": "ˈfɑːsəl",
-     "definition": "the remains or traces of a plant or animal that lived a long time ago",
-     "ko": "화석",
-     "audio": "https://assets.app.engoo.com/sounds/BTRWLfOOO80WkodqWXIVi4x7KxuhcvJxdLP2TToQgAo.mpga",
-     "examples": [
-      {
-       "text": "The newly found dinosaur fossil is believed to be about 80 million years old.",
-       "audio": "https://assets.app.engoo.com/sounds/6pqze1KoYNvxSzevInsgJS.mpga"
-      }
-     ]
-    },
-    {
-     "word": "hunt",
-     "pos": "Verb",
-     "pron": "hʌnt",
-     "definition": "to chase and kill a wild animal for food or sport",
-     "ko": "사냥하다",
-     "audio": "https://assets.app.engoo.com/sounds/43gE1vha0b3pWLyLy7lWEM.mpga",
-     "examples": [
-      {
-       "text": "In the UK, it's illegal to hunt ducks outside of the shooting season.",
-       "audio": "https://assets.app.engoo.com/sounds/4oaeA2NzckdokJbRHXGTJZ.mpga"
-      }
-     ]
-    }
-   ],
-   "discussion": [
-    "What are your thoughts on the researchers' findings?",
-    "Do you find it surprising that humans may have been collecting souvenirs for 500,000 years?",
-    "Do you have a lot of souvenirs from your travels?",
-    "What sorts of things do you like collecting as souvenirs?",
-    "Do you have any souvenirs that bring back very clear memories?"
-   ],
-   "furtherDiscussion": [
-    "What are some of your earliest travel memories?",
-    "What are some of your fondest travel memories?",
-    "What are the coolest travel experiences you've had?",
-    "Do you take a lot of photos when you travel?",
-    "How often do you look at old travel photos?"
-   ],
-   "questions": [
-    {
-     "text": "What are your thoughts on the researchers' findings?",
-     "section": "Discussion"
-    },
-    {
-     "text": "What sorts of things do you like collecting as souvenirs?",
-     "section": "Discussion"
-    },
-    {
-     "text": "What are the coolest travel experiences you've had?",
      "section": "Further Discussion"
     }
    ]
@@ -6437,247 +6473,6 @@
    ]
   },
   {
-   "id": "e7774d04-edaa-11f1-a2f8-cfd9ebc7dfa8",
-   "title": "Human Teachers Still Better than AI at Helping You Learn",
-   "intro": "This lesson explores a study comparing the effectiveness of human teachers and AI in helping students solve difficult math problems.",
-   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/3jQMAWcrBzigZHxTkhQtul.jpeg",
-   "contentLevel": 5,
-   "level": "beginner",
-   "publishedAt": "2026-12-05T17:00:00Z",
-   "url": "https://engoo.com/app/daily-news/article/human-teachers-still-better-than-ai-at-helping-you-learn/53dNBO2qEfGi-M_Z68ffqA",
-   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2yKHsWYkPdD0S4ukktYiIs.mpga",
-   "paragraphs": [
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "You're trying to solve a difficult math problem for school.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0D8LBkRcaDhhZikC8JknKP.mpga"
-      },
-      {
-       "text": "You know you could just ask AI to give you the answer, but that's not what you want — you want to understand how to do it yourself.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2NJJekFmdk1fG9HxjpVgpb.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "You could probably still try asking AI to explain it for you — but would it actually help you learn?",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2DTtBc0YuoAOgLdZ7oYljk.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Well, maybe.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/48ttmdloTtYDIxjTzuSBNu.mpga"
-      },
-      {
-       "text": "But it probably wouldn't be as good as just asking your teacher for help.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7XI1CINUetbe6DgzVNEAzU.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "A study done by the UK's University of Cambridge looked at 149 students aged 16 to 18, who were given very difficult math problems.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7JXF18NvbyMRLLaX4WdUCj.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Each student was put into one of three groups.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5ebKNbpuI4XpwZD6htXNGz.mpga"
-      },
-      {
-       "text": "One group was supported by a human teacher, while another was supported by an AI teacher.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/54cjj1gFT65Yzlk5iAgX4a.mpga"
-      },
-      {
-       "text": "The third group could use an internet search engine without AI features.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0KVh9leW77HCKf9FNlmypB.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The human and AI teachers were told to help the students solve the problems themselves, instead of giving them the answers.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4a0bWI2L37ndAQuPQr7AeW.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The group using the search engine had the hardest time.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7OAFTyhmON0QqaUDSrBmer.mpga"
-      },
-      {
-       "text": "These students solved the fewest problems, and 32% of them said they felt stressed.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0Ve3G3vqFUJrF8EKH3KhOu.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "Nineteen percent of the students working with the AI teacher felt stressed, and they still put in more effort than those who had a human teacher.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4Y9ot0S5wWEgHr9Iyl8DOi.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "But only 6% of students with the human teacher said they felt stressed, and these students solved the most problems.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/29MQ7TtJ42H3lIIBdY9kEE.mpga"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "sentences": [
-      {
-       "text": "The researchers believe this may be because human teachers are better at noticing when students are confused or losing interest.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3MgA0euo3xcU9wPXo1GSuI.mpga"
-      },
-      {
-       "text": "They can then change the way they explain something to help each student.",
-       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2Epq2etYlL62Pdc3JQpyeO.mpga"
-      }
-     ]
-    }
-   ],
-   "vocab": [
-    {
-     "word": "solve",
-     "pos": "Verb",
-     "pron": "sɑːlv",
-     "definition": "to find a solution or answer to a problem",
-     "ko": "풀다, 해결하다",
-     "audio": "https://assets.app.engoo.com/sounds/mIlX6m3xcyp9gwB6sWLbsm6o8mEdROVSvlXZb4BawPk.mpga",
-     "examples": [
-      {
-       "text": "We need to solve this issue by Friday.",
-       "audio": "https://assets.app.engoo.com/sounds/wLNWz0ZBOiyWMifSwrVdDs8aVQSNRananhwleaBMPMm.mpga"
-      }
-     ]
-    },
-    {
-     "word": "feature",
-     "pos": "Noun",
-     "pron": "ˈfiːtʃər",
-     "definition": "an important quality of something",
-     "ko": "특색, 특징, 장치, 기능",
-     "audio": "https://assets.app.engoo.com/sounds/N6C9tx1BldDzI2OciNclSGxLclEPLpjxnPXBlbH321q.mpga",
-     "examples": [
-      {
-       "text": "This TV is more expensive, but it does have a lot more features.",
-       "audio": "https://assets.app.engoo.com/sounds/4qhjiYq2KMwdiqWeVsMCog.mpga"
-      }
-     ]
-    },
-    {
-     "word": "stressed",
-     "pos": "Adjective",
-     "pron": "strest",
-     "definition": "feeling anxious, under pressure, or overwhelmed",
-     "ko": "스트레스를 받는",
-     "audio": "https://assets.app.engoo.com/sounds/2l4SV9wZZ4XsCdz5tlydoC.mpga",
-     "examples": [
-      {
-       "text": "I've been so stressed since starting my new job.",
-       "audio": "https://assets.app.engoo.com/sounds/3ForeaqfzaelpIGg0xmQD3.mpga"
-      }
-     ]
-    },
-    {
-     "word": "effort",
-     "pos": "Noun",
-     "pron": "ˈɛfərt",
-     "definition": "physical or mental energy",
-     "ko": "노력, 수고",
-     "audio": "https://assets.app.engoo.com/sounds/uXGNBR33ibXCtMWRUXGhj7NK3PkpvyCJdq3bTlEmt5M.mpga",
-     "examples": [
-      {
-       "text": "I put a lot of effort into this project.",
-       "audio": "https://assets.app.engoo.com/sounds/kssmmptx5pGzr7sGGjElWkVaDJvbynYUAALiuqKHidJ.mpga"
-      }
-     ]
-    },
-    {
-     "word": "confused",
-     "pos": "Adjective",
-     "pron": "kənˈfjuzd",
-     "definition": "not able to think clearly or understand",
-     "ko": "혼란스러워하는, 어리둥절한",
-     "audio": "https://assets.app.engoo.com/sounds/GxFMOx96cUyjsgmeQXfKMZO9TuP1ejRHVvFqaNrB8ly.mpga",
-     "examples": [
-      {
-       "text": "His explanation left me even more confused than I was before.",
-       "audio": "https://assets.app.engoo.com/sounds/5KTQt0z8hUwY8VMV0qSUCj.mpga"
-      }
-     ]
-    },
-    {
-     "word": "interest",
-     "pos": "Noun",
-     "pron": "ˈɪntrəst",
-     "definition": "the feeling of wanting to know more about someone or something",
-     "ko": "관심",
-     "audio": "https://assets.app.engoo.com/sounds/7hcDgs9wx8xx9NbTE32yYN.mpga",
-     "examples": [
-      {
-       "text": "So far, about 15 applicants have expressed their interest in the role.",
-       "audio": "https://assets.app.engoo.com/sounds/7RILjLXqGbWuOErFag5tDx.mpga"
-      }
-     ]
-    }
-   ],
-   "discussion": [
-    "What are your thoughts on the study's findings?",
-    "Does it surprise you that the human teachers were the most effective?",
-    "Who were some of your best or most supportive school teachers?",
-    "What digital tools were often used in the classroom when you were in school?",
-    "How do you think AI should be used in education?"
-   ],
-   "furtherDiscussion": [
-    "What subjects did you struggle with the most at school?",
-    "What school subjects did you find most interesting?",
-    "Did you have any teachers whose classes were always interesting?",
-    "What subjects do you think you'd be good at teaching?",
-    "What do you think are the best ways to get kids interested in what they're studying?"
-   ],
-   "questions": [
-    {
-     "text": "How do you think AI should be used in education?",
-     "section": "Discussion"
-    },
-    {
-     "text": "What are your thoughts on the study's findings?",
-     "section": "Discussion"
-    },
-    {
-     "text": "What do you think are the best ways to get kids interested in what they're studying?",
-     "section": "Further Discussion"
-    }
-   ]
-  },
-  {
    "id": "6c0dce84-e9d3-11f1-ae20-5b0d573bd47a",
    "title": "Young Japanese Are Bringing Journaling Back",
    "intro": "Explore how young people in Japan are reviving physical journaling, its rising popularity, and the benefits of writing by hand.",
@@ -6920,6 +6715,247 @@
    ]
   },
   {
+   "id": "e7774d04-edaa-11f1-a2f8-cfd9ebc7dfa8",
+   "title": "Human Teachers Still Better than AI at Helping You Learn",
+   "intro": "This lesson explores a study comparing the effectiveness of human teachers and AI in helping students solve difficult math problems.",
+   "image": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/images/3jQMAWcrBzigZHxTkhQtul.jpeg",
+   "contentLevel": 5,
+   "level": "beginner",
+   "publishedAt": "2026-12-05T17:00:00Z",
+   "url": "https://engoo.com/app/daily-news/article/human-teachers-still-better-than-ai-at-helping-you-learn/53dNBO2qEfGi-M_Z68ffqA",
+   "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2yKHsWYkPdD0S4ukktYiIs.mpga",
+   "paragraphs": [
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "You're trying to solve a difficult math problem for school.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0D8LBkRcaDhhZikC8JknKP.mpga"
+      },
+      {
+       "text": "You know you could just ask AI to give you the answer, but that's not what you want — you want to understand how to do it yourself.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2NJJekFmdk1fG9HxjpVgpb.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "You could probably still try asking AI to explain it for you — but would it actually help you learn?",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2DTtBc0YuoAOgLdZ7oYljk.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Well, maybe.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/48ttmdloTtYDIxjTzuSBNu.mpga"
+      },
+      {
+       "text": "But it probably wouldn't be as good as just asking your teacher for help.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7XI1CINUetbe6DgzVNEAzU.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "A study done by the UK's University of Cambridge looked at 149 students aged 16 to 18, who were given very difficult math problems.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7JXF18NvbyMRLLaX4WdUCj.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Each student was put into one of three groups.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/5ebKNbpuI4XpwZD6htXNGz.mpga"
+      },
+      {
+       "text": "One group was supported by a human teacher, while another was supported by an AI teacher.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/54cjj1gFT65Yzlk5iAgX4a.mpga"
+      },
+      {
+       "text": "The third group could use an internet search engine without AI features.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0KVh9leW77HCKf9FNlmypB.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The human and AI teachers were told to help the students solve the problems themselves, instead of giving them the answers.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4a0bWI2L37ndAQuPQr7AeW.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The group using the search engine had the hardest time.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/7OAFTyhmON0QqaUDSrBmer.mpga"
+      },
+      {
+       "text": "These students solved the fewest problems, and 32% of them said they felt stressed.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/0Ve3G3vqFUJrF8EKH3KhOu.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "Nineteen percent of the students working with the AI teacher felt stressed, and they still put in more effort than those who had a human teacher.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/4Y9ot0S5wWEgHr9Iyl8DOi.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "But only 6% of students with the human teacher said they felt stressed, and these students solved the most problems.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/29MQ7TtJ42H3lIIBdY9kEE.mpga"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "sentences": [
+      {
+       "text": "The researchers believe this may be because human teachers are better at noticing when students are confused or losing interest.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/3MgA0euo3xcU9wPXo1GSuI.mpga"
+      },
+      {
+       "text": "They can then change the way they explain something to help each student.",
+       "audio": "https://assets.app.engoo.com/organizations/5d2656f1-9162-461d-88c7-b2505623d8cb/sounds/2Epq2etYlL62Pdc3JQpyeO.mpga"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "word": "solve",
+     "pos": "Verb",
+     "pron": "sɑːlv",
+     "definition": "to find a solution or answer to a problem",
+     "ko": "풀다, 해결하다",
+     "audio": "https://assets.app.engoo.com/sounds/mIlX6m3xcyp9gwB6sWLbsm6o8mEdROVSvlXZb4BawPk.mpga",
+     "examples": [
+      {
+       "text": "We need to solve this issue by Friday.",
+       "audio": "https://assets.app.engoo.com/sounds/wLNWz0ZBOiyWMifSwrVdDs8aVQSNRananhwleaBMPMm.mpga"
+      }
+     ]
+    },
+    {
+     "word": "feature",
+     "pos": "Noun",
+     "pron": "ˈfiːtʃər",
+     "definition": "an important quality of something",
+     "ko": "특색, 특징, 장치, 기능",
+     "audio": "https://assets.app.engoo.com/sounds/N6C9tx1BldDzI2OciNclSGxLclEPLpjxnPXBlbH321q.mpga",
+     "examples": [
+      {
+       "text": "This TV is more expensive, but it does have a lot more features.",
+       "audio": "https://assets.app.engoo.com/sounds/4qhjiYq2KMwdiqWeVsMCog.mpga"
+      }
+     ]
+    },
+    {
+     "word": "stressed",
+     "pos": "Adjective",
+     "pron": "strest",
+     "definition": "feeling anxious, under pressure, or overwhelmed",
+     "ko": "스트레스를 받는",
+     "audio": "https://assets.app.engoo.com/sounds/2l4SV9wZZ4XsCdz5tlydoC.mpga",
+     "examples": [
+      {
+       "text": "I've been so stressed since starting my new job.",
+       "audio": "https://assets.app.engoo.com/sounds/3ForeaqfzaelpIGg0xmQD3.mpga"
+      }
+     ]
+    },
+    {
+     "word": "effort",
+     "pos": "Noun",
+     "pron": "ˈɛfərt",
+     "definition": "physical or mental energy",
+     "ko": "노력, 수고",
+     "audio": "https://assets.app.engoo.com/sounds/uXGNBR33ibXCtMWRUXGhj7NK3PkpvyCJdq3bTlEmt5M.mpga",
+     "examples": [
+      {
+       "text": "I put a lot of effort into this project.",
+       "audio": "https://assets.app.engoo.com/sounds/kssmmptx5pGzr7sGGjElWkVaDJvbynYUAALiuqKHidJ.mpga"
+      }
+     ]
+    },
+    {
+     "word": "confused",
+     "pos": "Adjective",
+     "pron": "kənˈfjuzd",
+     "definition": "not able to think clearly or understand",
+     "ko": "혼란스러워하는, 어리둥절한",
+     "audio": "https://assets.app.engoo.com/sounds/GxFMOx96cUyjsgmeQXfKMZO9TuP1ejRHVvFqaNrB8ly.mpga",
+     "examples": [
+      {
+       "text": "His explanation left me even more confused than I was before.",
+       "audio": "https://assets.app.engoo.com/sounds/5KTQt0z8hUwY8VMV0qSUCj.mpga"
+      }
+     ]
+    },
+    {
+     "word": "interest",
+     "pos": "Noun",
+     "pron": "ˈɪntrəst",
+     "definition": "the feeling of wanting to know more about someone or something",
+     "ko": "관심",
+     "audio": "https://assets.app.engoo.com/sounds/7hcDgs9wx8xx9NbTE32yYN.mpga",
+     "examples": [
+      {
+       "text": "So far, about 15 applicants have expressed their interest in the role.",
+       "audio": "https://assets.app.engoo.com/sounds/7RILjLXqGbWuOErFag5tDx.mpga"
+      }
+     ]
+    }
+   ],
+   "discussion": [
+    "What are your thoughts on the study's findings?",
+    "Does it surprise you that the human teachers were the most effective?",
+    "Who were some of your best or most supportive school teachers?",
+    "What digital tools were often used in the classroom when you were in school?",
+    "How do you think AI should be used in education?"
+   ],
+   "furtherDiscussion": [
+    "What subjects did you struggle with the most at school?",
+    "What school subjects did you find most interesting?",
+    "Did you have any teachers whose classes were always interesting?",
+    "What subjects do you think you'd be good at teaching?",
+    "What do you think are the best ways to get kids interested in what they're studying?"
+   ],
+   "questions": [
+    {
+     "text": "How do you think AI should be used in education?",
+     "section": "Discussion"
+    },
+    {
+     "text": "What are your thoughts on the study's findings?",
+     "section": "Discussion"
+    },
+    {
+     "text": "What do you think are the best ways to get kids interested in what they're studying?",
+     "section": "Further Discussion"
+    }
+   ]
+  },
+  {
    "id": "35e406d8-727d-11ed-aff8-2fde207eb708",
    "title": "Eat, Drink and Be Merry at These Christmas Markets",
    "intro": "Explore Christmas markets around the world, from Vienna to Vancouver, and discover their festive foods, attractions, and unique holiday traditions.",
@@ -7063,20 +7099,16 @@
      ]
     },
     {
-     "word": "display",
+     "word": "statue",
      "pos": "Noun",
-     "pron": "dɪˈspleɪ",
-     "definition": "a show, performance, etc. done for public entertainment; a collection of objects shown to advertise or entertain",
-     "ko": "전시, 진열, 과시",
-     "audio": "https://assets.app.engoo.com/sounds/HXiYp1VhHoyqVjvVJL5oAQjq4JekbKdfgh9GBDvvsT7.mpga",
+     "pron": "ˈstætʃuː",
+     "definition": "a figure of a person or animal made out of stone, wood, etc.",
+     "ko": "조각상, 석상",
+     "audio": "https://assets.app.engoo.com/sounds/STNuherI0dhWqH0ni36bzSntm5nvGM7WAkR2rrzDFpI.mpga",
      "examples": [
       {
-       "text": "We watched a brilliant display of gymnastics at the national championship last week.",
-       "audio": "https://assets.app.engoo.com/sounds/2mOEOEF7Q5mAFibTn70hQ8.mpga"
-      },
-      {
-       "text": "The museum features an impressive display of Native American artifacts.",
-       "audio": "https://assets.app.engoo.com/sounds/6Ibbv5F0LRnKawZf6Aj3Ht.mpga"
+       "text": "A number of Easter Island's famous statues were damaged by a fire in October 2022.",
+       "audio": "https://assets.app.engoo.com/sounds/54mzYVsfyLup0LvFJBTtOS.mpga"
       }
      ]
     },
